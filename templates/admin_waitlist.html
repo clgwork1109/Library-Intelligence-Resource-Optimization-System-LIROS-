@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Waitlist - Library System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='styles.css') }}" rel="stylesheet">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <nav class="col-md-2 d-md-block admin-sidebar">
+                <div class="position-sticky pt-3">
+                    <div class="text-center mb-4">
+                        <h5 class="text-white">📚 Admin Panel</h5>
+                    </div>
+                    <ul class="nav flex-column">
+                        <li class="nav-item">
+                            <a class="admin-nav-link" href="{{ url_for('admin_inventory') }}">
+                                <i class="fas fa-books"></i> Book Inventory
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="admin-nav-link active" href="{{ url_for('admin_waitlist') }}">
+                                <i class="fas fa-clock"></i> Waitlist
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="admin-nav-link" href="{{ url_for('index') }}">
+                                <i class="fas fa-home"></i> Library Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="admin-nav-link" href="{{ url_for('admin_logout') }}">
+                                <i class="fas fa-sign-out-alt"></i> Logout
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <!-- Main content -->
+            <main class="col-md-10 ms-sm-auto px-md-4">
+                <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+                    <h1 class="h2"><i class="fas fa-clock"></i> Waitlist Management</h1>
+                </div>
+
+                <div class="row mb-4">
+                    <div class="col-md-4">
+                        <div class="card text-white bg-warning">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h5 class="card-title">Total Waiting</h5>
+                                        <h2 class="mb-0">{{ waitlist|length }}</h2>
+                                    </div>
+                                    <div class="align-self-center">
+                                        <i class="fas fa-users fa-3x opacity-75"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card text-white bg-info">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h5 class="card-title">Unique Books</h5>
+                                        <h2 class="mb-0">{{ waitlist|map(attribute='book_id')|unique|list|length }}</h2>
+                                    </div>
+                                    <div class="align-self-center">
+                                        <i class="fas fa-book fa-3x opacity-75"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card text-white bg-secondary">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h5 class="card-title">Avg Wait Time</h5>
+                                        <h2 class="mb-0">2-3 days</h2>
+                                    </div>
+                                    <div class="align-self-center">
+                                        <i class="fas fa-calendar fa-3x opacity-75"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                {% if waitlist %}
+                <div class="card">
+                    <div class="card-header gradient-warning text-white">
+                        <h5 class="mb-0">⏰ Current Waitlist</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-striped">
+                                <thead>
+                                    <tr>
+                                        <th>Position</th>
+                                        <th>Book ID</th>
+                                        <th>Book Title</th>
+                                        <th>Author</th>
+                                        <th>Student Email</th>
+                                        <th>Date Added</th>
+                                        <th>Wait Time</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for entry in waitlist %}
+                                    <tr>
+                                        <td>
+                                            <span class="badge bg-primary">#{{ loop.index }}</span>
+                                        </td>
+                                        <td><strong>{{ entry.book_id }}</strong></td>
+                                        <td>{{ entry.book_title }}</td>
+                                        <td>{{ entry.book_author }}</td>
+                                        <td>{{ entry.email }}</td>
+                                        <td>{{ entry.timestamp[:10] }}</td>
+                                        <td>
+                                            {% set wait_days = (moment().diff(moment(entry.timestamp), 'days')) %}
+                                            {% if wait_days == 0 %}
+                                                <span class="badge bg-success">Today</span>
+                                            {% elif wait_days == 1 %}
+                                                <span class="badge bg-warning">1 day</span>
+                                            {% else %}
+                                                <span class="badge bg-danger">{{ wait_days }} days</span>
+                                            {% endif %}
+                                        </td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                {% else %}
+                <div class="card">
+                    <div class="card-body text-center py-5">
+                        <i class="fas fa-check-circle text-success" style="font-size: 4rem;"></i>
+                        <h3 class="mt-3">No One Waiting!</h3>
+                        <p class="text-muted">All requested books are currently available. Great job managing the inventory!</p>
+                    </div>
+                </div>
+                {% endif %}
+            </main>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

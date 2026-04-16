@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Inventory - Library System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='styles.css') }}" rel="stylesheet">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <nav class="col-md-2 d-md-block admin-sidebar">
+                <div class="position-sticky pt-3">
+                    <div class="text-center mb-4">
+                        <h5 class="text-white">📚 Admin Panel</h5>
+                    </div>
+                    <ul class="nav flex-column">
+                        <li class="nav-item">
+                            <a class="admin-nav-link active" href="{{ url_for('admin_inventory') }}">
+                                <i class="fas fa-books"></i> Book Inventory
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="admin-nav-link" href="{{ url_for('admin_waitlist') }}">
+                                <i class="fas fa-clock"></i> Waitlist
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="admin-nav-link" href="{{ url_for('index') }}">
+                                <i class="fas fa-home"></i> Library Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="admin-nav-link" href="{{ url_for('admin_logout') }}">
+                                <i class="fas fa-sign-out-alt"></i> Logout
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <!-- Main content -->
+            <main class="col-md-10 ms-sm-auto px-md-4">
+                <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+                    <h1 class="h2"><i class="fas fa-books"></i> Book Inventory</h1>
+                </div>
+
+                <div class="row mb-4">
+                    <div class="col-md-3">
+                        <div class="card text-white gradient-success">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h5 class="card-title">Total Titles</h5>
+                                        <h2 class="mb-0">{{ books|length }}</h2>
+                                    </div>
+                                    <div class="align-self-center">
+                                        <i class="fas fa-book fa-3x opacity-75"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card text-white bg-success">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h5 class="card-title">Available Copies</h5>
+                                        <h2 class="mb-0">{{ books|map(attribute='available_copies')|map('int')|sum }}</h2>
+                                    </div>
+                                    <div class="align-self-center">
+                                        <i class="fas fa-check-circle fa-3x opacity-75"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card text-white bg-danger">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h5 class="card-title">Issued Copies</h5>
+                                        <h2 class="mb-0">{{ (books|map(attribute='total_copies')|map('int')|sum) - (books|map(attribute='available_copies')|map('int')|sum) }}</h2>
+                                    </div>
+                                    <div class="align-self-center">
+                                        <i class="fas fa-times-circle fa-3x opacity-75"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card text-white bg-warning">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h5 class="card-title">Availability Rate</h5>
+                                        {% set total_c = books|map(attribute='total_copies')|map('int')|sum %}
+                                        {% set avail_c = books|map(attribute='available_copies')|map('int')|sum %}
+                                        <h2 class="mb-0">{{ ((avail_c / total_c) * 100)|round|int }}%</h2>
+                                    </div>
+                                    <div class="align-self-center">
+                                        <i class="fas fa-percentage fa-3x opacity-75"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mb-4">
+                    <div class="col-md-12">
+                        <div class="card shadow-sm border-primary">
+                            <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                                <h5 class="mb-0"><i class="fas fa-chart-line"></i> Research Analytics: Demand & Resource Optimization</h5>
+                                <span class="badge bg-light text-primary">Live Insights</span>
+                            </div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <h6>🔥 Trending Books (Highest Demand)</h6>
+                                        <ul class="list-group list-group-flush">
+                                            {% for book in books|sort(attribute='request_count', reverse=True) %}
+                                                {% if loop.index <= 5 and book.request_count|int > 0 %}
+                                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                                    {{ book.title[:40] }}...
+                                                    <span class="badge bg-danger rounded-pill">{{ book.request_count }} requests</span>
+                                                </li>
+                                                {% endif %}
+                                            {% endfor %}
+                                        </ul>
+                                    </div>
+                                    <div class="col-md-6 border-start">
+                                        <h6>📊 Demand by Category</h6>
+                                        <div class="progress-stacked mt-3" style="height: 30px;">
+                                            {% set total_req = books|map(attribute='request_count')|map('int')|sum %}
+                                            {% if total_req > 0 %}
+                                                {% set categories = [] %}
+                                                {% for book in books %}
+                                                    {% if book.category not in categories %}
+                                                        {% set _ = categories.append(book.category) %}
+                                                    {% endif %}
+                                                {% endfor %}
+                                                
+                                                {% for cat in categories %}
+                                                    {% set cat_req = books|selectattr('category', 'equalto', cat)|map(attribute='request_count')|map('int')|sum %}
+                                                    {% if cat_req > 0 %}
+                                                        <div class="progress" role="progressbar" style="width: {{ (cat_req / total_req * 100)|round }}%" 
+                                                             title="{{ cat }}: {{ cat_req }} requests">
+                                                            <div class="progress-bar {% if loop.index % 2 == 0 %}bg-info{% else %}bg-primary{% endif %}"></div>
+                                                        </div>
+                                                    {% endif %}
+                                                {% endfor %}
+                                            {% else %}
+                                                <p class="text-muted">No demand data collected yet.</p>
+                                            {% endif %}
+                                        </div>
+                                        <p class="small text-muted mt-2">The distribution above shows which academic categories are currently driving the most interest.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header gradient-bg text-white">
+                        <h5 class="mb-0">📚 Complete Book Inventory</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-striped">
+                                <thead>
+                                    <tr>
+                                        <th>Book ID</th>
+                                        <th>Title</th>
+                                        <th>Author</th>
+                                        <th>Category</th>
+                                        <th>Total Copies</th>
+                                        <th>Available</th>
+                                        <th>Issued</th>
+                                        <th>Demand</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for book in books %}
+                                    <tr>
+                                        <td><strong>{{ book.book_id }}</strong></td>
+                                        <td>{{ book.title }}</td>
+                                        <td>{{ book.author }}</td>
+                                        <td><span class="badge bg-light text-dark">{{ book.category }}</span></td>
+                                        <td>{{ book.total_copies }}</td>
+                                        <td>{{ book.available_copies }}</td>
+                                        <td>{{ (book.total_copies|int) - (book.available_copies|int) }}</td>
+                                        <td>
+                                            <div class="d-flex align-items-center">
+                                                <div class="progress flex-grow-1 me-2" style="height: 10px;">
+                                                    <div class="progress-bar bg-warning" style="width: {{ [book.request_count|int * 10, 100]|min }}%"></div>
+                                                </div>
+                                                <span class="small">{{ book.request_count }}</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            {% if book.available_copies|int > 0 %}
+                                                <span class="badge bg-success">Available</span>
+                                            {% else %}
+                                                <span class="badge bg-danger">Out of Stock</span>
+                                            {% endif %}
+                                        </td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

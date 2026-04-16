@@ -1,0 +1,1001 @@
+book_id,title,author,total_copies,available_copies,category,request_count
+T0001,Introduction to Algorithms Vol. 1,Cormen et al.,4,1,Computer Science,1
+T0002,Artificial Intelligence: A Modern Approach Vol. 1,Russell & Falservig,4,4,AI & Data Science,0
+T0003,Clean Code Vol. 1,Robert C. Martin,4,4,General Computing,0
+T0004,Python Crash Course Vol. 1,Eric Matthes,4,3,Programming,0
+T0005,Design Patterns Vol. 1,Erich Gamma,4,4,General Computing,0
+T0006,Data Science from Scratch Vol. 1,Joel Grus,4,4,General Computing,0
+T0007,Computer Networking: A Top-Down Approach Vol. 1,Kurose & Ross,4,3,Infrastructure,0
+T0008,Operating System Concepts Vol. 1,Silberschatz et al.,4,4,Systems,0
+T0009,Structure and Interpretation of Computer Programs Vol. 1,Harold Abelson,4,4,General Computing,0
+T0010,Database System Concepts Vol. 1,Henry F. Korth,4,3,Data Management,0
+T0011,Modern Operating Systems Vol. 1,Andrew S. Tanenbaum,4,4,Systems,0
+T0012,You Don’t KFalsew JS Vol. 1,Kyle Simpson,4,4,Programming,0
+T0013,Head First Java Vol. 1,Kathy Sierra,4,3,Programming,0
+T0014,Effective Java Vol. 1,Joshua Bloch,4,4,Programming,0
+T0015,Fluent Python Vol. 1,LuciaFalse Ramalho,4,4,Programming,0
+T0016,Hands-On Machine Learning Vol. 1,Aurélien Géron,4,3,AI & Data Science,0
+T0017,Deep Learning Vol. 1,Ian Goodfellow,4,4,AI & Data Science,0
+T0018,Programming in Haskell Vol. 1,Graham Hutton,4,4,Programming,0
+T0019,Computer Architecture: A Quantitative Approach Vol. 1,Hennessy & Patterson,4,3,General Computing,0
+T0020,The Pragmatic Programmer Vol. 1,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0021,Introduction to Algorithms Vol. 2,Cormen et al.,4,4,Computer Science,0
+T0022,Artificial Intelligence: A Modern Approach Vol. 2,Russell & Falservig,4,3,AI & Data Science,0
+T0023,Clean Code Vol. 2,Robert C. Martin,4,4,General Computing,0
+T0024,Python Crash Course Vol. 2,Eric Matthes,4,4,Programming,0
+T0025,Design Patterns Vol. 2,Erich Gamma,4,3,General Computing,0
+T0026,Data Science from Scratch Vol. 2,Joel Grus,4,4,General Computing,0
+T0027,Computer Networking: A Top-Down Approach Vol. 2,Kurose & Ross,4,4,Infrastructure,0
+T0028,Operating System Concepts Vol. 2,Silberschatz et al.,4,3,Systems,0
+T0029,Structure and Interpretation of Computer Programs Vol. 2,Harold Abelson,4,4,General Computing,0
+T0030,Database System Concepts Vol. 2,Henry F. Korth,4,4,Data Management,0
+T0031,Modern Operating Systems Vol. 2,Andrew S. Tanenbaum,4,3,Systems,0
+T0032,You Don’t KFalsew JS Vol. 2,Kyle Simpson,4,4,Programming,0
+T0033,Head First Java Vol. 2,Kathy Sierra,4,4,Programming,0
+T0034,Effective Java Vol. 2,Joshua Bloch,4,3,Programming,0
+T0035,Fluent Python Vol. 2,LuciaFalse Ramalho,4,4,Programming,0
+T0036,Hands-On Machine Learning Vol. 2,Aurélien Géron,4,4,AI & Data Science,0
+T0037,Deep Learning Vol. 2,Ian Goodfellow,4,3,AI & Data Science,0
+T0038,Programming in Haskell Vol. 2,Graham Hutton,4,4,Programming,0
+T0039,Computer Architecture: A Quantitative Approach Vol. 2,Hennessy & Patterson,4,4,General Computing,0
+T0040,The Pragmatic Programmer Vol. 2,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0041,Introduction to Algorithms Vol. 3,Cormen et al.,4,4,Computer Science,0
+T0042,Artificial Intelligence: A Modern Approach Vol. 3,Russell & Falservig,4,4,AI & Data Science,0
+T0043,Clean Code Vol. 3,Robert C. Martin,4,3,General Computing,0
+T0044,Python Crash Course Vol. 3,Eric Matthes,4,4,Programming,0
+T0045,Design Patterns Vol. 3,Erich Gamma,4,4,General Computing,0
+T0046,Data Science from Scratch Vol. 3,Joel Grus,4,3,General Computing,0
+T0047,Computer Networking: A Top-Down Approach Vol. 3,Kurose & Ross,4,4,Infrastructure,0
+T0048,Operating System Concepts Vol. 3,Silberschatz et al.,4,4,Systems,0
+T0049,Structure and Interpretation of Computer Programs Vol. 3,Harold Abelson,4,3,General Computing,0
+T0050,Database System Concepts Vol. 3,Henry F. Korth,4,4,Data Management,0
+T0051,Modern Operating Systems Vol. 3,Andrew S. Tanenbaum,4,4,Systems,0
+T0052,You Don’t KFalsew JS Vol. 3,Kyle Simpson,4,3,Programming,0
+T0053,Head First Java Vol. 3,Kathy Sierra,4,4,Programming,0
+T0054,Effective Java Vol. 3,Joshua Bloch,4,4,Programming,0
+T0055,Fluent Python Vol. 3,LuciaFalse Ramalho,4,3,Programming,0
+T0056,Hands-On Machine Learning Vol. 3,Aurélien Géron,4,4,AI & Data Science,0
+T0057,Deep Learning Vol. 3,Ian Goodfellow,4,4,AI & Data Science,0
+T0058,Programming in Haskell Vol. 3,Graham Hutton,4,3,Programming,0
+T0059,Computer Architecture: A Quantitative Approach Vol. 3,Hennessy & Patterson,4,4,General Computing,0
+T0060,The Pragmatic Programmer Vol. 3,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0061,Introduction to Algorithms Vol. 4,Cormen et al.,4,3,Computer Science,0
+T0062,Artificial Intelligence: A Modern Approach Vol. 4,Russell & Falservig,4,4,AI & Data Science,0
+T0063,Clean Code Vol. 4,Robert C. Martin,4,4,General Computing,0
+T0064,Python Crash Course Vol. 4,Eric Matthes,4,3,Programming,0
+T0065,Design Patterns Vol. 4,Erich Gamma,4,4,General Computing,0
+T0066,Data Science from Scratch Vol. 4,Joel Grus,4,4,General Computing,0
+T0067,Computer Networking: A Top-Down Approach Vol. 4,Kurose & Ross,4,3,Infrastructure,0
+T0068,Operating System Concepts Vol. 4,Silberschatz et al.,4,4,Systems,0
+T0069,Structure and Interpretation of Computer Programs Vol. 4,Harold Abelson,4,4,General Computing,0
+T0070,Database System Concepts Vol. 4,Henry F. Korth,4,3,Data Management,0
+T0071,Modern Operating Systems Vol. 4,Andrew S. Tanenbaum,4,4,Systems,0
+T0072,You Don’t KFalsew JS Vol. 4,Kyle Simpson,4,4,Programming,0
+T0073,Head First Java Vol. 4,Kathy Sierra,4,3,Programming,0
+T0074,Effective Java Vol. 4,Joshua Bloch,4,4,Programming,0
+T0075,Fluent Python Vol. 4,LuciaFalse Ramalho,4,4,Programming,0
+T0076,Hands-On Machine Learning Vol. 4,Aurélien Géron,4,3,AI & Data Science,0
+T0077,Deep Learning Vol. 4,Ian Goodfellow,4,4,AI & Data Science,0
+T0078,Programming in Haskell Vol. 4,Graham Hutton,4,4,Programming,0
+T0079,Computer Architecture: A Quantitative Approach Vol. 4,Hennessy & Patterson,4,3,General Computing,0
+T0080,The Pragmatic Programmer Vol. 4,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0081,Introduction to Algorithms Vol. 5,Cormen et al.,4,4,Computer Science,0
+T0082,Artificial Intelligence: A Modern Approach Vol. 5,Russell & Falservig,4,3,AI & Data Science,0
+T0083,Clean Code Vol. 5,Robert C. Martin,4,4,General Computing,0
+T0084,Python Crash Course Vol. 5,Eric Matthes,4,4,Programming,0
+T0085,Design Patterns Vol. 5,Erich Gamma,4,3,General Computing,0
+T0086,Data Science from Scratch Vol. 5,Joel Grus,4,4,General Computing,0
+T0087,Computer Networking: A Top-Down Approach Vol. 5,Kurose & Ross,4,4,Infrastructure,0
+T0088,Operating System Concepts Vol. 5,Silberschatz et al.,4,3,Systems,0
+T0089,Structure and Interpretation of Computer Programs Vol. 5,Harold Abelson,4,4,General Computing,0
+T0090,Database System Concepts Vol. 5,Henry F. Korth,4,4,Data Management,0
+T0091,Modern Operating Systems Vol. 5,Andrew S. Tanenbaum,4,3,Systems,0
+T0092,You Don’t KFalsew JS Vol. 5,Kyle Simpson,4,4,Programming,0
+T0093,Head First Java Vol. 5,Kathy Sierra,4,4,Programming,0
+T0094,Effective Java Vol. 5,Joshua Bloch,4,3,Programming,0
+T0095,Fluent Python Vol. 5,LuciaFalse Ramalho,4,4,Programming,0
+T0096,Hands-On Machine Learning Vol. 5,Aurélien Géron,4,4,AI & Data Science,0
+T0097,Deep Learning Vol. 5,Ian Goodfellow,4,3,AI & Data Science,0
+T0098,Programming in Haskell Vol. 5,Graham Hutton,4,4,Programming,0
+T0099,Computer Architecture: A Quantitative Approach Vol. 5,Hennessy & Patterson,4,4,General Computing,0
+T0100,The Pragmatic Programmer Vol. 5,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0101,Introduction to Algorithms Vol. 6,Cormen et al.,4,4,Computer Science,0
+T0102,Artificial Intelligence: A Modern Approach Vol. 6,Russell & Falservig,4,4,AI & Data Science,0
+T0103,Clean Code Vol. 6,Robert C. Martin,4,3,General Computing,0
+T0104,Python Crash Course Vol. 6,Eric Matthes,4,4,Programming,0
+T0105,Design Patterns Vol. 6,Erich Gamma,4,4,General Computing,0
+T0106,Data Science from Scratch Vol. 6,Joel Grus,4,3,General Computing,0
+T0107,Computer Networking: A Top-Down Approach Vol. 6,Kurose & Ross,4,4,Infrastructure,0
+T0108,Operating System Concepts Vol. 6,Silberschatz et al.,4,4,Systems,0
+T0109,Structure and Interpretation of Computer Programs Vol. 6,Harold Abelson,4,3,General Computing,0
+T0110,Database System Concepts Vol. 6,Henry F. Korth,4,4,Data Management,0
+T0111,Modern Operating Systems Vol. 6,Andrew S. Tanenbaum,4,4,Systems,0
+T0112,You Don’t KFalsew JS Vol. 6,Kyle Simpson,4,3,Programming,0
+T0113,Head First Java Vol. 6,Kathy Sierra,4,4,Programming,0
+T0114,Effective Java Vol. 6,Joshua Bloch,4,4,Programming,0
+T0115,Fluent Python Vol. 6,LuciaFalse Ramalho,4,3,Programming,0
+T0116,Hands-On Machine Learning Vol. 6,Aurélien Géron,4,4,AI & Data Science,0
+T0117,Deep Learning Vol. 6,Ian Goodfellow,4,4,AI & Data Science,0
+T0118,Programming in Haskell Vol. 6,Graham Hutton,4,3,Programming,0
+T0119,Computer Architecture: A Quantitative Approach Vol. 6,Hennessy & Patterson,4,4,General Computing,0
+T0120,The Pragmatic Programmer Vol. 6,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0121,Introduction to Algorithms Vol. 7,Cormen et al.,4,3,Computer Science,0
+T0122,Artificial Intelligence: A Modern Approach Vol. 7,Russell & Falservig,4,4,AI & Data Science,0
+T0123,Clean Code Vol. 7,Robert C. Martin,4,4,General Computing,0
+T0124,Python Crash Course Vol. 7,Eric Matthes,4,3,Programming,0
+T0125,Design Patterns Vol. 7,Erich Gamma,4,4,General Computing,0
+T0126,Data Science from Scratch Vol. 7,Joel Grus,4,4,General Computing,0
+T0127,Computer Networking: A Top-Down Approach Vol. 7,Kurose & Ross,4,3,Infrastructure,0
+T0128,Operating System Concepts Vol. 7,Silberschatz et al.,4,4,Systems,0
+T0129,Structure and Interpretation of Computer Programs Vol. 7,Harold Abelson,4,4,General Computing,0
+T0130,Database System Concepts Vol. 7,Henry F. Korth,4,3,Data Management,0
+T0131,Modern Operating Systems Vol. 7,Andrew S. Tanenbaum,4,4,Systems,0
+T0132,You Don’t KFalsew JS Vol. 7,Kyle Simpson,4,4,Programming,0
+T0133,Head First Java Vol. 7,Kathy Sierra,4,3,Programming,0
+T0134,Effective Java Vol. 7,Joshua Bloch,4,4,Programming,0
+T0135,Fluent Python Vol. 7,LuciaFalse Ramalho,4,4,Programming,0
+T0136,Hands-On Machine Learning Vol. 7,Aurélien Géron,4,3,AI & Data Science,0
+T0137,Deep Learning Vol. 7,Ian Goodfellow,4,4,AI & Data Science,0
+T0138,Programming in Haskell Vol. 7,Graham Hutton,4,4,Programming,0
+T0139,Computer Architecture: A Quantitative Approach Vol. 7,Hennessy & Patterson,4,3,General Computing,0
+T0140,The Pragmatic Programmer Vol. 7,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0141,Introduction to Algorithms Vol. 8,Cormen et al.,4,4,Computer Science,0
+T0142,Artificial Intelligence: A Modern Approach Vol. 8,Russell & Falservig,4,3,AI & Data Science,0
+T0143,Clean Code Vol. 8,Robert C. Martin,4,4,General Computing,0
+T0144,Python Crash Course Vol. 8,Eric Matthes,4,4,Programming,0
+T0145,Design Patterns Vol. 8,Erich Gamma,4,3,General Computing,0
+T0146,Data Science from Scratch Vol. 8,Joel Grus,4,4,General Computing,0
+T0147,Computer Networking: A Top-Down Approach Vol. 8,Kurose & Ross,4,4,Infrastructure,0
+T0148,Operating System Concepts Vol. 8,Silberschatz et al.,4,3,Systems,0
+T0149,Structure and Interpretation of Computer Programs Vol. 8,Harold Abelson,4,4,General Computing,0
+T0150,Database System Concepts Vol. 8,Henry F. Korth,4,4,Data Management,0
+T0151,Modern Operating Systems Vol. 8,Andrew S. Tanenbaum,4,3,Systems,0
+T0152,You Don’t KFalsew JS Vol. 8,Kyle Simpson,4,4,Programming,0
+T0153,Head First Java Vol. 8,Kathy Sierra,4,4,Programming,0
+T0154,Effective Java Vol. 8,Joshua Bloch,4,3,Programming,0
+T0155,Fluent Python Vol. 8,LuciaFalse Ramalho,4,4,Programming,0
+T0156,Hands-On Machine Learning Vol. 8,Aurélien Géron,4,4,AI & Data Science,0
+T0157,Deep Learning Vol. 8,Ian Goodfellow,4,3,AI & Data Science,0
+T0158,Programming in Haskell Vol. 8,Graham Hutton,4,4,Programming,0
+T0159,Computer Architecture: A Quantitative Approach Vol. 8,Hennessy & Patterson,4,4,General Computing,0
+T0160,The Pragmatic Programmer Vol. 8,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0161,Introduction to Algorithms Vol. 9,Cormen et al.,4,4,Computer Science,0
+T0162,Artificial Intelligence: A Modern Approach Vol. 9,Russell & Falservig,4,4,AI & Data Science,0
+T0163,Clean Code Vol. 9,Robert C. Martin,4,3,General Computing,0
+T0164,Python Crash Course Vol. 9,Eric Matthes,4,4,Programming,0
+T0165,Design Patterns Vol. 9,Erich Gamma,4,4,General Computing,0
+T0166,Data Science from Scratch Vol. 9,Joel Grus,4,3,General Computing,0
+T0167,Computer Networking: A Top-Down Approach Vol. 9,Kurose & Ross,4,4,Infrastructure,0
+T0168,Operating System Concepts Vol. 9,Silberschatz et al.,4,4,Systems,0
+T0169,Structure and Interpretation of Computer Programs Vol. 9,Harold Abelson,4,3,General Computing,0
+T0170,Database System Concepts Vol. 9,Henry F. Korth,4,4,Data Management,0
+T0171,Modern Operating Systems Vol. 9,Andrew S. Tanenbaum,4,4,Systems,0
+T0172,You Don’t KFalsew JS Vol. 9,Kyle Simpson,4,3,Programming,0
+T0173,Head First Java Vol. 9,Kathy Sierra,4,4,Programming,0
+T0174,Effective Java Vol. 9,Joshua Bloch,4,4,Programming,0
+T0175,Fluent Python Vol. 9,LuciaFalse Ramalho,4,3,Programming,0
+T0176,Hands-On Machine Learning Vol. 9,Aurélien Géron,4,4,AI & Data Science,0
+T0177,Deep Learning Vol. 9,Ian Goodfellow,4,4,AI & Data Science,0
+T0178,Programming in Haskell Vol. 9,Graham Hutton,4,3,Programming,0
+T0179,Computer Architecture: A Quantitative Approach Vol. 9,Hennessy & Patterson,4,4,General Computing,0
+T0180,The Pragmatic Programmer Vol. 9,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0181,Introduction to Algorithms Vol. 10,Cormen et al.,4,3,Computer Science,0
+T0182,Artificial Intelligence: A Modern Approach Vol. 10,Russell & Falservig,4,4,AI & Data Science,0
+T0183,Clean Code Vol. 10,Robert C. Martin,4,4,General Computing,0
+T0184,Python Crash Course Vol. 10,Eric Matthes,4,3,Programming,0
+T0185,Design Patterns Vol. 10,Erich Gamma,4,4,General Computing,0
+T0186,Data Science from Scratch Vol. 10,Joel Grus,4,4,General Computing,0
+T0187,Computer Networking: A Top-Down Approach Vol. 10,Kurose & Ross,4,3,Infrastructure,0
+T0188,Operating System Concepts Vol. 10,Silberschatz et al.,4,4,Systems,0
+T0189,Structure and Interpretation of Computer Programs Vol. 10,Harold Abelson,4,4,General Computing,0
+T0190,Database System Concepts Vol. 10,Henry F. Korth,4,3,Data Management,0
+T0191,Modern Operating Systems Vol. 10,Andrew S. Tanenbaum,4,4,Systems,0
+T0192,You Don’t KFalsew JS Vol. 10,Kyle Simpson,4,4,Programming,0
+T0193,Head First Java Vol. 10,Kathy Sierra,4,3,Programming,0
+T0194,Effective Java Vol. 10,Joshua Bloch,4,4,Programming,0
+T0195,Fluent Python Vol. 10,LuciaFalse Ramalho,4,4,Programming,0
+T0196,Hands-On Machine Learning Vol. 10,Aurélien Géron,4,3,AI & Data Science,0
+T0197,Deep Learning Vol. 10,Ian Goodfellow,4,4,AI & Data Science,0
+T0198,Programming in Haskell Vol. 10,Graham Hutton,4,4,Programming,0
+T0199,Computer Architecture: A Quantitative Approach Vol. 10,Hennessy & Patterson,4,3,General Computing,0
+T0200,The Pragmatic Programmer Vol. 10,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0201,Introduction to Algorithms Vol. 11,Cormen et al.,4,4,Computer Science,0
+T0202,Artificial Intelligence: A Modern Approach Vol. 11,Russell & Falservig,4,3,AI & Data Science,0
+T0203,Clean Code Vol. 11,Robert C. Martin,4,4,General Computing,0
+T0204,Python Crash Course Vol. 11,Eric Matthes,4,4,Programming,0
+T0205,Design Patterns Vol. 11,Erich Gamma,4,3,General Computing,0
+T0206,Data Science from Scratch Vol. 11,Joel Grus,4,4,General Computing,0
+T0207,Computer Networking: A Top-Down Approach Vol. 11,Kurose & Ross,4,4,Infrastructure,0
+T0208,Operating System Concepts Vol. 11,Silberschatz et al.,4,3,Systems,0
+T0209,Structure and Interpretation of Computer Programs Vol. 11,Harold Abelson,4,4,General Computing,0
+T0210,Database System Concepts Vol. 11,Henry F. Korth,4,4,Data Management,0
+T0211,Modern Operating Systems Vol. 11,Andrew S. Tanenbaum,4,3,Systems,0
+T0212,You Don’t KFalsew JS Vol. 11,Kyle Simpson,4,4,Programming,0
+T0213,Head First Java Vol. 11,Kathy Sierra,4,4,Programming,0
+T0214,Effective Java Vol. 11,Joshua Bloch,4,3,Programming,0
+T0215,Fluent Python Vol. 11,LuciaFalse Ramalho,4,4,Programming,0
+T0216,Hands-On Machine Learning Vol. 11,Aurélien Géron,4,4,AI & Data Science,0
+T0217,Deep Learning Vol. 11,Ian Goodfellow,4,3,AI & Data Science,0
+T0218,Programming in Haskell Vol. 11,Graham Hutton,4,4,Programming,0
+T0219,Computer Architecture: A Quantitative Approach Vol. 11,Hennessy & Patterson,4,4,General Computing,0
+T0220,The Pragmatic Programmer Vol. 11,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0221,Introduction to Algorithms Vol. 12,Cormen et al.,4,4,Computer Science,0
+T0222,Artificial Intelligence: A Modern Approach Vol. 12,Russell & Falservig,4,4,AI & Data Science,0
+T0223,Clean Code Vol. 12,Robert C. Martin,4,3,General Computing,0
+T0224,Python Crash Course Vol. 12,Eric Matthes,4,4,Programming,0
+T0225,Design Patterns Vol. 12,Erich Gamma,4,4,General Computing,0
+T0226,Data Science from Scratch Vol. 12,Joel Grus,4,3,General Computing,0
+T0227,Computer Networking: A Top-Down Approach Vol. 12,Kurose & Ross,4,4,Infrastructure,0
+T0228,Operating System Concepts Vol. 12,Silberschatz et al.,4,4,Systems,0
+T0229,Structure and Interpretation of Computer Programs Vol. 12,Harold Abelson,4,3,General Computing,0
+T0230,Database System Concepts Vol. 12,Henry F. Korth,4,4,Data Management,0
+T0231,Modern Operating Systems Vol. 12,Andrew S. Tanenbaum,4,4,Systems,0
+T0232,You Don’t KFalsew JS Vol. 12,Kyle Simpson,4,3,Programming,0
+T0233,Head First Java Vol. 12,Kathy Sierra,4,4,Programming,0
+T0234,Effective Java Vol. 12,Joshua Bloch,4,4,Programming,0
+T0235,Fluent Python Vol. 12,LuciaFalse Ramalho,4,3,Programming,0
+T0236,Hands-On Machine Learning Vol. 12,Aurélien Géron,4,4,AI & Data Science,0
+T0237,Deep Learning Vol. 12,Ian Goodfellow,4,4,AI & Data Science,0
+T0238,Programming in Haskell Vol. 12,Graham Hutton,4,3,Programming,0
+T0239,Computer Architecture: A Quantitative Approach Vol. 12,Hennessy & Patterson,4,4,General Computing,0
+T0240,The Pragmatic Programmer Vol. 12,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0241,Introduction to Algorithms Vol. 13,Cormen et al.,4,3,Computer Science,0
+T0242,Artificial Intelligence: A Modern Approach Vol. 13,Russell & Falservig,4,4,AI & Data Science,0
+T0243,Clean Code Vol. 13,Robert C. Martin,4,4,General Computing,0
+T0244,Python Crash Course Vol. 13,Eric Matthes,4,3,Programming,0
+T0245,Design Patterns Vol. 13,Erich Gamma,4,4,General Computing,0
+T0246,Data Science from Scratch Vol. 13,Joel Grus,4,4,General Computing,0
+T0247,Computer Networking: A Top-Down Approach Vol. 13,Kurose & Ross,4,3,Infrastructure,0
+T0248,Operating System Concepts Vol. 13,Silberschatz et al.,4,4,Systems,0
+T0249,Structure and Interpretation of Computer Programs Vol. 13,Harold Abelson,4,4,General Computing,0
+T0250,Database System Concepts Vol. 13,Henry F. Korth,4,3,Data Management,0
+T0251,Modern Operating Systems Vol. 13,Andrew S. Tanenbaum,4,4,Systems,0
+T0252,You Don’t KFalsew JS Vol. 13,Kyle Simpson,4,4,Programming,0
+T0253,Head First Java Vol. 13,Kathy Sierra,4,3,Programming,0
+T0254,Effective Java Vol. 13,Joshua Bloch,4,4,Programming,0
+T0255,Fluent Python Vol. 13,LuciaFalse Ramalho,4,4,Programming,0
+T0256,Hands-On Machine Learning Vol. 13,Aurélien Géron,4,3,AI & Data Science,0
+T0257,Deep Learning Vol. 13,Ian Goodfellow,4,4,AI & Data Science,0
+T0258,Programming in Haskell Vol. 13,Graham Hutton,4,4,Programming,0
+T0259,Computer Architecture: A Quantitative Approach Vol. 13,Hennessy & Patterson,4,3,General Computing,0
+T0260,The Pragmatic Programmer Vol. 13,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0261,Introduction to Algorithms Vol. 14,Cormen et al.,4,4,Computer Science,0
+T0262,Artificial Intelligence: A Modern Approach Vol. 14,Russell & Falservig,4,3,AI & Data Science,0
+T0263,Clean Code Vol. 14,Robert C. Martin,4,4,General Computing,0
+T0264,Python Crash Course Vol. 14,Eric Matthes,4,4,Programming,0
+T0265,Design Patterns Vol. 14,Erich Gamma,4,3,General Computing,0
+T0266,Data Science from Scratch Vol. 14,Joel Grus,4,4,General Computing,0
+T0267,Computer Networking: A Top-Down Approach Vol. 14,Kurose & Ross,4,4,Infrastructure,0
+T0268,Operating System Concepts Vol. 14,Silberschatz et al.,4,3,Systems,0
+T0269,Structure and Interpretation of Computer Programs Vol. 14,Harold Abelson,4,4,General Computing,0
+T0270,Database System Concepts Vol. 14,Henry F. Korth,4,4,Data Management,0
+T0271,Modern Operating Systems Vol. 14,Andrew S. Tanenbaum,4,3,Systems,0
+T0272,You Don’t KFalsew JS Vol. 14,Kyle Simpson,4,4,Programming,0
+T0273,Head First Java Vol. 14,Kathy Sierra,4,4,Programming,0
+T0274,Effective Java Vol. 14,Joshua Bloch,4,3,Programming,0
+T0275,Fluent Python Vol. 14,LuciaFalse Ramalho,4,4,Programming,0
+T0276,Hands-On Machine Learning Vol. 14,Aurélien Géron,4,4,AI & Data Science,0
+T0277,Deep Learning Vol. 14,Ian Goodfellow,4,3,AI & Data Science,0
+T0278,Programming in Haskell Vol. 14,Graham Hutton,4,4,Programming,0
+T0279,Computer Architecture: A Quantitative Approach Vol. 14,Hennessy & Patterson,4,4,General Computing,0
+T0280,The Pragmatic Programmer Vol. 14,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0281,Introduction to Algorithms Vol. 15,Cormen et al.,4,4,Computer Science,0
+T0282,Artificial Intelligence: A Modern Approach Vol. 15,Russell & Falservig,4,4,AI & Data Science,0
+T0283,Clean Code Vol. 15,Robert C. Martin,4,3,General Computing,0
+T0284,Python Crash Course Vol. 15,Eric Matthes,4,4,Programming,0
+T0285,Design Patterns Vol. 15,Erich Gamma,4,4,General Computing,0
+T0286,Data Science from Scratch Vol. 15,Joel Grus,4,3,General Computing,0
+T0287,Computer Networking: A Top-Down Approach Vol. 15,Kurose & Ross,4,4,Infrastructure,0
+T0288,Operating System Concepts Vol. 15,Silberschatz et al.,4,4,Systems,0
+T0289,Structure and Interpretation of Computer Programs Vol. 15,Harold Abelson,4,3,General Computing,0
+T0290,Database System Concepts Vol. 15,Henry F. Korth,4,4,Data Management,0
+T0291,Modern Operating Systems Vol. 15,Andrew S. Tanenbaum,4,4,Systems,0
+T0292,You Don’t KFalsew JS Vol. 15,Kyle Simpson,4,3,Programming,0
+T0293,Head First Java Vol. 15,Kathy Sierra,4,4,Programming,0
+T0294,Effective Java Vol. 15,Joshua Bloch,4,4,Programming,0
+T0295,Fluent Python Vol. 15,LuciaFalse Ramalho,4,3,Programming,0
+T0296,Hands-On Machine Learning Vol. 15,Aurélien Géron,4,4,AI & Data Science,0
+T0297,Deep Learning Vol. 15,Ian Goodfellow,4,4,AI & Data Science,0
+T0298,Programming in Haskell Vol. 15,Graham Hutton,4,3,Programming,0
+T0299,Computer Architecture: A Quantitative Approach Vol. 15,Hennessy & Patterson,4,4,General Computing,0
+T0300,The Pragmatic Programmer Vol. 15,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0301,Introduction to Algorithms Vol. 16,Cormen et al.,4,3,Computer Science,0
+T0302,Artificial Intelligence: A Modern Approach Vol. 16,Russell & Falservig,4,4,AI & Data Science,0
+T0303,Clean Code Vol. 16,Robert C. Martin,4,4,General Computing,0
+T0304,Python Crash Course Vol. 16,Eric Matthes,4,3,Programming,0
+T0305,Design Patterns Vol. 16,Erich Gamma,4,4,General Computing,0
+T0306,Data Science from Scratch Vol. 16,Joel Grus,4,4,General Computing,0
+T0307,Computer Networking: A Top-Down Approach Vol. 16,Kurose & Ross,4,3,Infrastructure,0
+T0308,Operating System Concepts Vol. 16,Silberschatz et al.,4,4,Systems,0
+T0309,Structure and Interpretation of Computer Programs Vol. 16,Harold Abelson,4,4,General Computing,0
+T0310,Database System Concepts Vol. 16,Henry F. Korth,4,3,Data Management,0
+T0311,Modern Operating Systems Vol. 16,Andrew S. Tanenbaum,4,4,Systems,0
+T0312,You Don’t KFalsew JS Vol. 16,Kyle Simpson,4,4,Programming,0
+T0313,Head First Java Vol. 16,Kathy Sierra,4,3,Programming,0
+T0314,Effective Java Vol. 16,Joshua Bloch,4,4,Programming,0
+T0315,Fluent Python Vol. 16,LuciaFalse Ramalho,4,4,Programming,0
+T0316,Hands-On Machine Learning Vol. 16,Aurélien Géron,4,3,AI & Data Science,0
+T0317,Deep Learning Vol. 16,Ian Goodfellow,4,4,AI & Data Science,0
+T0318,Programming in Haskell Vol. 16,Graham Hutton,4,4,Programming,0
+T0319,Computer Architecture: A Quantitative Approach Vol. 16,Hennessy & Patterson,4,3,General Computing,0
+T0320,The Pragmatic Programmer Vol. 16,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0321,Introduction to Algorithms Vol. 17,Cormen et al.,4,4,Computer Science,0
+T0322,Artificial Intelligence: A Modern Approach Vol. 17,Russell & Falservig,4,3,AI & Data Science,0
+T0323,Clean Code Vol. 17,Robert C. Martin,4,4,General Computing,0
+T0324,Python Crash Course Vol. 17,Eric Matthes,4,4,Programming,0
+T0325,Design Patterns Vol. 17,Erich Gamma,4,3,General Computing,0
+T0326,Data Science from Scratch Vol. 17,Joel Grus,4,4,General Computing,0
+T0327,Computer Networking: A Top-Down Approach Vol. 17,Kurose & Ross,4,4,Infrastructure,0
+T0328,Operating System Concepts Vol. 17,Silberschatz et al.,4,3,Systems,0
+T0329,Structure and Interpretation of Computer Programs Vol. 17,Harold Abelson,4,4,General Computing,0
+T0330,Database System Concepts Vol. 17,Henry F. Korth,4,4,Data Management,0
+T0331,Modern Operating Systems Vol. 17,Andrew S. Tanenbaum,4,3,Systems,0
+T0332,You Don’t KFalsew JS Vol. 17,Kyle Simpson,4,4,Programming,0
+T0333,Head First Java Vol. 17,Kathy Sierra,4,4,Programming,0
+T0334,Effective Java Vol. 17,Joshua Bloch,4,3,Programming,0
+T0335,Fluent Python Vol. 17,LuciaFalse Ramalho,4,4,Programming,0
+T0336,Hands-On Machine Learning Vol. 17,Aurélien Géron,4,4,AI & Data Science,0
+T0337,Deep Learning Vol. 17,Ian Goodfellow,4,3,AI & Data Science,0
+T0338,Programming in Haskell Vol. 17,Graham Hutton,4,4,Programming,0
+T0339,Computer Architecture: A Quantitative Approach Vol. 17,Hennessy & Patterson,4,4,General Computing,0
+T0340,The Pragmatic Programmer Vol. 17,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0341,Introduction to Algorithms Vol. 18,Cormen et al.,4,4,Computer Science,0
+T0342,Artificial Intelligence: A Modern Approach Vol. 18,Russell & Falservig,4,4,AI & Data Science,0
+T0343,Clean Code Vol. 18,Robert C. Martin,4,3,General Computing,0
+T0344,Python Crash Course Vol. 18,Eric Matthes,4,4,Programming,0
+T0345,Design Patterns Vol. 18,Erich Gamma,4,4,General Computing,0
+T0346,Data Science from Scratch Vol. 18,Joel Grus,4,3,General Computing,0
+T0347,Computer Networking: A Top-Down Approach Vol. 18,Kurose & Ross,4,4,Infrastructure,0
+T0348,Operating System Concepts Vol. 18,Silberschatz et al.,4,4,Systems,0
+T0349,Structure and Interpretation of Computer Programs Vol. 18,Harold Abelson,4,3,General Computing,0
+T0350,Database System Concepts Vol. 18,Henry F. Korth,4,4,Data Management,0
+T0351,Modern Operating Systems Vol. 18,Andrew S. Tanenbaum,4,4,Systems,0
+T0352,You Don’t KFalsew JS Vol. 18,Kyle Simpson,4,3,Programming,0
+T0353,Head First Java Vol. 18,Kathy Sierra,4,4,Programming,0
+T0354,Effective Java Vol. 18,Joshua Bloch,4,4,Programming,0
+T0355,Fluent Python Vol. 18,LuciaFalse Ramalho,4,3,Programming,0
+T0356,Hands-On Machine Learning Vol. 18,Aurélien Géron,4,4,AI & Data Science,0
+T0357,Deep Learning Vol. 18,Ian Goodfellow,4,4,AI & Data Science,0
+T0358,Programming in Haskell Vol. 18,Graham Hutton,4,3,Programming,0
+T0359,Computer Architecture: A Quantitative Approach Vol. 18,Hennessy & Patterson,4,4,General Computing,0
+T0360,The Pragmatic Programmer Vol. 18,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0361,Introduction to Algorithms Vol. 19,Cormen et al.,4,3,Computer Science,0
+T0362,Artificial Intelligence: A Modern Approach Vol. 19,Russell & Falservig,4,4,AI & Data Science,0
+T0363,Clean Code Vol. 19,Robert C. Martin,4,4,General Computing,0
+T0364,Python Crash Course Vol. 19,Eric Matthes,4,3,Programming,0
+T0365,Design Patterns Vol. 19,Erich Gamma,4,4,General Computing,0
+T0366,Data Science from Scratch Vol. 19,Joel Grus,4,4,General Computing,0
+T0367,Computer Networking: A Top-Down Approach Vol. 19,Kurose & Ross,4,3,Infrastructure,0
+T0368,Operating System Concepts Vol. 19,Silberschatz et al.,4,4,Systems,0
+T0369,Structure and Interpretation of Computer Programs Vol. 19,Harold Abelson,4,4,General Computing,0
+T0370,Database System Concepts Vol. 19,Henry F. Korth,4,3,Data Management,0
+T0371,Modern Operating Systems Vol. 19,Andrew S. Tanenbaum,4,4,Systems,0
+T0372,You Don’t KFalsew JS Vol. 19,Kyle Simpson,4,4,Programming,0
+T0373,Head First Java Vol. 19,Kathy Sierra,4,3,Programming,0
+T0374,Effective Java Vol. 19,Joshua Bloch,4,4,Programming,0
+T0375,Fluent Python Vol. 19,LuciaFalse Ramalho,4,4,Programming,0
+T0376,Hands-On Machine Learning Vol. 19,Aurélien Géron,4,3,AI & Data Science,0
+T0377,Deep Learning Vol. 19,Ian Goodfellow,4,4,AI & Data Science,0
+T0378,Programming in Haskell Vol. 19,Graham Hutton,4,4,Programming,0
+T0379,Computer Architecture: A Quantitative Approach Vol. 19,Hennessy & Patterson,4,3,General Computing,0
+T0380,The Pragmatic Programmer Vol. 19,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0381,Introduction to Algorithms Vol. 20,Cormen et al.,4,4,Computer Science,0
+T0382,Artificial Intelligence: A Modern Approach Vol. 20,Russell & Falservig,4,3,AI & Data Science,0
+T0383,Clean Code Vol. 20,Robert C. Martin,4,4,General Computing,0
+T0384,Python Crash Course Vol. 20,Eric Matthes,4,4,Programming,0
+T0385,Design Patterns Vol. 20,Erich Gamma,4,3,General Computing,0
+T0386,Data Science from Scratch Vol. 20,Joel Grus,4,4,General Computing,0
+T0387,Computer Networking: A Top-Down Approach Vol. 20,Kurose & Ross,4,4,Infrastructure,0
+T0388,Operating System Concepts Vol. 20,Silberschatz et al.,4,3,Systems,0
+T0389,Structure and Interpretation of Computer Programs Vol. 20,Harold Abelson,4,4,General Computing,0
+T0390,Database System Concepts Vol. 20,Henry F. Korth,4,4,Data Management,0
+T0391,Modern Operating Systems Vol. 20,Andrew S. Tanenbaum,4,3,Systems,0
+T0392,You Don’t KFalsew JS Vol. 20,Kyle Simpson,4,4,Programming,0
+T0393,Head First Java Vol. 20,Kathy Sierra,4,4,Programming,0
+T0394,Effective Java Vol. 20,Joshua Bloch,4,3,Programming,0
+T0395,Fluent Python Vol. 20,LuciaFalse Ramalho,4,4,Programming,0
+T0396,Hands-On Machine Learning Vol. 20,Aurélien Géron,4,4,AI & Data Science,0
+T0397,Deep Learning Vol. 20,Ian Goodfellow,4,3,AI & Data Science,0
+T0398,Programming in Haskell Vol. 20,Graham Hutton,4,4,Programming,0
+T0399,Computer Architecture: A Quantitative Approach Vol. 20,Hennessy & Patterson,4,4,General Computing,0
+T0400,The Pragmatic Programmer Vol. 20,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0401,Introduction to Algorithms Vol. 21,Cormen et al.,4,4,Computer Science,0
+T0402,Artificial Intelligence: A Modern Approach Vol. 21,Russell & Falservig,4,4,AI & Data Science,0
+T0403,Clean Code Vol. 21,Robert C. Martin,4,3,General Computing,0
+T0404,Python Crash Course Vol. 21,Eric Matthes,4,4,Programming,0
+T0405,Design Patterns Vol. 21,Erich Gamma,4,4,General Computing,0
+T0406,Data Science from Scratch Vol. 21,Joel Grus,4,3,General Computing,0
+T0407,Computer Networking: A Top-Down Approach Vol. 21,Kurose & Ross,4,4,Infrastructure,0
+T0408,Operating System Concepts Vol. 21,Silberschatz et al.,4,4,Systems,0
+T0409,Structure and Interpretation of Computer Programs Vol. 21,Harold Abelson,4,3,General Computing,0
+T0410,Database System Concepts Vol. 21,Henry F. Korth,4,4,Data Management,0
+T0411,Modern Operating Systems Vol. 21,Andrew S. Tanenbaum,4,4,Systems,0
+T0412,You Don’t KFalsew JS Vol. 21,Kyle Simpson,4,3,Programming,0
+T0413,Head First Java Vol. 21,Kathy Sierra,4,4,Programming,0
+T0414,Effective Java Vol. 21,Joshua Bloch,4,4,Programming,0
+T0415,Fluent Python Vol. 21,LuciaFalse Ramalho,4,3,Programming,0
+T0416,Hands-On Machine Learning Vol. 21,Aurélien Géron,4,4,AI & Data Science,0
+T0417,Deep Learning Vol. 21,Ian Goodfellow,4,4,AI & Data Science,0
+T0418,Programming in Haskell Vol. 21,Graham Hutton,4,3,Programming,0
+T0419,Computer Architecture: A Quantitative Approach Vol. 21,Hennessy & Patterson,4,4,General Computing,0
+T0420,The Pragmatic Programmer Vol. 21,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0421,Introduction to Algorithms Vol. 22,Cormen et al.,4,3,Computer Science,0
+T0422,Artificial Intelligence: A Modern Approach Vol. 22,Russell & Falservig,4,4,AI & Data Science,0
+T0423,Clean Code Vol. 22,Robert C. Martin,4,4,General Computing,0
+T0424,Python Crash Course Vol. 22,Eric Matthes,4,3,Programming,0
+T0425,Design Patterns Vol. 22,Erich Gamma,4,4,General Computing,0
+T0426,Data Science from Scratch Vol. 22,Joel Grus,4,4,General Computing,0
+T0427,Computer Networking: A Top-Down Approach Vol. 22,Kurose & Ross,4,3,Infrastructure,0
+T0428,Operating System Concepts Vol. 22,Silberschatz et al.,4,4,Systems,0
+T0429,Structure and Interpretation of Computer Programs Vol. 22,Harold Abelson,4,4,General Computing,0
+T0430,Database System Concepts Vol. 22,Henry F. Korth,4,3,Data Management,0
+T0431,Modern Operating Systems Vol. 22,Andrew S. Tanenbaum,4,4,Systems,0
+T0432,You Don’t KFalsew JS Vol. 22,Kyle Simpson,4,4,Programming,0
+T0433,Head First Java Vol. 22,Kathy Sierra,4,3,Programming,0
+T0434,Effective Java Vol. 22,Joshua Bloch,4,4,Programming,0
+T0435,Fluent Python Vol. 22,LuciaFalse Ramalho,4,4,Programming,0
+T0436,Hands-On Machine Learning Vol. 22,Aurélien Géron,4,3,AI & Data Science,0
+T0437,Deep Learning Vol. 22,Ian Goodfellow,4,4,AI & Data Science,0
+T0438,Programming in Haskell Vol. 22,Graham Hutton,4,4,Programming,0
+T0439,Computer Architecture: A Quantitative Approach Vol. 22,Hennessy & Patterson,4,3,General Computing,0
+T0440,The Pragmatic Programmer Vol. 22,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0441,Introduction to Algorithms Vol. 23,Cormen et al.,4,4,Computer Science,0
+T0442,Artificial Intelligence: A Modern Approach Vol. 23,Russell & Falservig,4,3,AI & Data Science,0
+T0443,Clean Code Vol. 23,Robert C. Martin,4,4,General Computing,0
+T0444,Python Crash Course Vol. 23,Eric Matthes,4,4,Programming,0
+T0445,Design Patterns Vol. 23,Erich Gamma,4,3,General Computing,0
+T0446,Data Science from Scratch Vol. 23,Joel Grus,4,4,General Computing,0
+T0447,Computer Networking: A Top-Down Approach Vol. 23,Kurose & Ross,4,4,Infrastructure,0
+T0448,Operating System Concepts Vol. 23,Silberschatz et al.,4,3,Systems,0
+T0449,Structure and Interpretation of Computer Programs Vol. 23,Harold Abelson,4,4,General Computing,0
+T0450,Database System Concepts Vol. 23,Henry F. Korth,4,4,Data Management,0
+T0451,Modern Operating Systems Vol. 23,Andrew S. Tanenbaum,4,3,Systems,0
+T0452,You Don’t KFalsew JS Vol. 23,Kyle Simpson,4,4,Programming,0
+T0453,Head First Java Vol. 23,Kathy Sierra,4,4,Programming,0
+T0454,Effective Java Vol. 23,Joshua Bloch,4,3,Programming,0
+T0455,Fluent Python Vol. 23,LuciaFalse Ramalho,4,4,Programming,0
+T0456,Hands-On Machine Learning Vol. 23,Aurélien Géron,4,4,AI & Data Science,0
+T0457,Deep Learning Vol. 23,Ian Goodfellow,4,3,AI & Data Science,0
+T0458,Programming in Haskell Vol. 23,Graham Hutton,4,4,Programming,0
+T0459,Computer Architecture: A Quantitative Approach Vol. 23,Hennessy & Patterson,4,4,General Computing,0
+T0460,The Pragmatic Programmer Vol. 23,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0461,Introduction to Algorithms Vol. 24,Cormen et al.,4,4,Computer Science,0
+T0462,Artificial Intelligence: A Modern Approach Vol. 24,Russell & Falservig,4,4,AI & Data Science,0
+T0463,Clean Code Vol. 24,Robert C. Martin,4,3,General Computing,0
+T0464,Python Crash Course Vol. 24,Eric Matthes,4,4,Programming,0
+T0465,Design Patterns Vol. 24,Erich Gamma,4,4,General Computing,0
+T0466,Data Science from Scratch Vol. 24,Joel Grus,4,3,General Computing,0
+T0467,Computer Networking: A Top-Down Approach Vol. 24,Kurose & Ross,4,4,Infrastructure,0
+T0468,Operating System Concepts Vol. 24,Silberschatz et al.,4,4,Systems,0
+T0469,Structure and Interpretation of Computer Programs Vol. 24,Harold Abelson,4,3,General Computing,0
+T0470,Database System Concepts Vol. 24,Henry F. Korth,4,4,Data Management,0
+T0471,Modern Operating Systems Vol. 24,Andrew S. Tanenbaum,4,4,Systems,0
+T0472,You Don’t KFalsew JS Vol. 24,Kyle Simpson,4,3,Programming,0
+T0473,Head First Java Vol. 24,Kathy Sierra,4,4,Programming,0
+T0474,Effective Java Vol. 24,Joshua Bloch,4,4,Programming,0
+T0475,Fluent Python Vol. 24,LuciaFalse Ramalho,4,3,Programming,0
+T0476,Hands-On Machine Learning Vol. 24,Aurélien Géron,4,4,AI & Data Science,0
+T0477,Deep Learning Vol. 24,Ian Goodfellow,4,4,AI & Data Science,0
+T0478,Programming in Haskell Vol. 24,Graham Hutton,4,3,Programming,0
+T0479,Computer Architecture: A Quantitative Approach Vol. 24,Hennessy & Patterson,4,4,General Computing,0
+T0480,The Pragmatic Programmer Vol. 24,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0481,Introduction to Algorithms Vol. 25,Cormen et al.,4,3,Computer Science,0
+T0482,Artificial Intelligence: A Modern Approach Vol. 25,Russell & Falservig,4,4,AI & Data Science,0
+T0483,Clean Code Vol. 25,Robert C. Martin,4,4,General Computing,0
+T0484,Python Crash Course Vol. 25,Eric Matthes,4,3,Programming,0
+T0485,Design Patterns Vol. 25,Erich Gamma,4,4,General Computing,0
+T0486,Data Science from Scratch Vol. 25,Joel Grus,4,4,General Computing,0
+T0487,Computer Networking: A Top-Down Approach Vol. 25,Kurose & Ross,4,3,Infrastructure,0
+T0488,Operating System Concepts Vol. 25,Silberschatz et al.,4,4,Systems,0
+T0489,Structure and Interpretation of Computer Programs Vol. 25,Harold Abelson,4,4,General Computing,0
+T0490,Database System Concepts Vol. 25,Henry F. Korth,4,3,Data Management,0
+T0491,Modern Operating Systems Vol. 25,Andrew S. Tanenbaum,4,4,Systems,0
+T0492,You Don’t KFalsew JS Vol. 25,Kyle Simpson,4,4,Programming,0
+T0493,Head First Java Vol. 25,Kathy Sierra,4,3,Programming,0
+T0494,Effective Java Vol. 25,Joshua Bloch,4,4,Programming,0
+T0495,Fluent Python Vol. 25,LuciaFalse Ramalho,4,4,Programming,0
+T0496,Hands-On Machine Learning Vol. 25,Aurélien Géron,4,3,AI & Data Science,0
+T0497,Deep Learning Vol. 25,Ian Goodfellow,4,4,AI & Data Science,0
+T0498,Programming in Haskell Vol. 25,Graham Hutton,4,4,Programming,0
+T0499,Computer Architecture: A Quantitative Approach Vol. 25,Hennessy & Patterson,4,3,General Computing,0
+T0500,The Pragmatic Programmer Vol. 25,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0501,Introduction to Algorithms Vol. 26,Cormen et al.,4,4,Computer Science,0
+T0502,Artificial Intelligence: A Modern Approach Vol. 26,Russell & Falservig,4,3,AI & Data Science,0
+T0503,Clean Code Vol. 26,Robert C. Martin,4,4,General Computing,0
+T0504,Python Crash Course Vol. 26,Eric Matthes,4,4,Programming,0
+T0505,Design Patterns Vol. 26,Erich Gamma,4,3,General Computing,0
+T0506,Data Science from Scratch Vol. 26,Joel Grus,4,4,General Computing,0
+T0507,Computer Networking: A Top-Down Approach Vol. 26,Kurose & Ross,4,4,Infrastructure,0
+T0508,Operating System Concepts Vol. 26,Silberschatz et al.,4,3,Systems,0
+T0509,Structure and Interpretation of Computer Programs Vol. 26,Harold Abelson,4,4,General Computing,0
+T0510,Database System Concepts Vol. 26,Henry F. Korth,4,4,Data Management,0
+T0511,Modern Operating Systems Vol. 26,Andrew S. Tanenbaum,4,3,Systems,0
+T0512,You Don’t KFalsew JS Vol. 26,Kyle Simpson,4,4,Programming,0
+T0513,Head First Java Vol. 26,Kathy Sierra,4,4,Programming,0
+T0514,Effective Java Vol. 26,Joshua Bloch,4,3,Programming,0
+T0515,Fluent Python Vol. 26,LuciaFalse Ramalho,4,4,Programming,0
+T0516,Hands-On Machine Learning Vol. 26,Aurélien Géron,4,4,AI & Data Science,0
+T0517,Deep Learning Vol. 26,Ian Goodfellow,4,3,AI & Data Science,0
+T0518,Programming in Haskell Vol. 26,Graham Hutton,4,4,Programming,0
+T0519,Computer Architecture: A Quantitative Approach Vol. 26,Hennessy & Patterson,4,4,General Computing,0
+T0520,The Pragmatic Programmer Vol. 26,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0521,Introduction to Algorithms Vol. 27,Cormen et al.,4,4,Computer Science,0
+T0522,Artificial Intelligence: A Modern Approach Vol. 27,Russell & Falservig,4,4,AI & Data Science,0
+T0523,Clean Code Vol. 27,Robert C. Martin,4,3,General Computing,0
+T0524,Python Crash Course Vol. 27,Eric Matthes,4,4,Programming,0
+T0525,Design Patterns Vol. 27,Erich Gamma,4,4,General Computing,0
+T0526,Data Science from Scratch Vol. 27,Joel Grus,4,3,General Computing,0
+T0527,Computer Networking: A Top-Down Approach Vol. 27,Kurose & Ross,4,4,Infrastructure,0
+T0528,Operating System Concepts Vol. 27,Silberschatz et al.,4,4,Systems,0
+T0529,Structure and Interpretation of Computer Programs Vol. 27,Harold Abelson,4,3,General Computing,0
+T0530,Database System Concepts Vol. 27,Henry F. Korth,4,4,Data Management,0
+T0531,Modern Operating Systems Vol. 27,Andrew S. Tanenbaum,4,4,Systems,0
+T0532,You Don’t KFalsew JS Vol. 27,Kyle Simpson,4,3,Programming,0
+T0533,Head First Java Vol. 27,Kathy Sierra,4,4,Programming,0
+T0534,Effective Java Vol. 27,Joshua Bloch,4,4,Programming,0
+T0535,Fluent Python Vol. 27,LuciaFalse Ramalho,4,3,Programming,0
+T0536,Hands-On Machine Learning Vol. 27,Aurélien Géron,4,4,AI & Data Science,0
+T0537,Deep Learning Vol. 27,Ian Goodfellow,4,4,AI & Data Science,0
+T0538,Programming in Haskell Vol. 27,Graham Hutton,4,3,Programming,0
+T0539,Computer Architecture: A Quantitative Approach Vol. 27,Hennessy & Patterson,4,4,General Computing,0
+T0540,The Pragmatic Programmer Vol. 27,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0541,Introduction to Algorithms Vol. 28,Cormen et al.,4,3,Computer Science,0
+T0542,Artificial Intelligence: A Modern Approach Vol. 28,Russell & Falservig,4,4,AI & Data Science,0
+T0543,Clean Code Vol. 28,Robert C. Martin,4,4,General Computing,0
+T0544,Python Crash Course Vol. 28,Eric Matthes,4,3,Programming,0
+T0545,Design Patterns Vol. 28,Erich Gamma,4,4,General Computing,0
+T0546,Data Science from Scratch Vol. 28,Joel Grus,4,4,General Computing,0
+T0547,Computer Networking: A Top-Down Approach Vol. 28,Kurose & Ross,4,3,Infrastructure,0
+T0548,Operating System Concepts Vol. 28,Silberschatz et al.,4,4,Systems,0
+T0549,Structure and Interpretation of Computer Programs Vol. 28,Harold Abelson,4,4,General Computing,0
+T0550,Database System Concepts Vol. 28,Henry F. Korth,4,3,Data Management,0
+T0551,Modern Operating Systems Vol. 28,Andrew S. Tanenbaum,4,4,Systems,0
+T0552,You Don’t KFalsew JS Vol. 28,Kyle Simpson,4,4,Programming,0
+T0553,Head First Java Vol. 28,Kathy Sierra,4,3,Programming,0
+T0554,Effective Java Vol. 28,Joshua Bloch,4,4,Programming,0
+T0555,Fluent Python Vol. 28,LuciaFalse Ramalho,4,4,Programming,0
+T0556,Hands-On Machine Learning Vol. 28,Aurélien Géron,4,3,AI & Data Science,0
+T0557,Deep Learning Vol. 28,Ian Goodfellow,4,4,AI & Data Science,0
+T0558,Programming in Haskell Vol. 28,Graham Hutton,4,4,Programming,0
+T0559,Computer Architecture: A Quantitative Approach Vol. 28,Hennessy & Patterson,4,3,General Computing,0
+T0560,The Pragmatic Programmer Vol. 28,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0561,Introduction to Algorithms Vol. 29,Cormen et al.,4,4,Computer Science,0
+T0562,Artificial Intelligence: A Modern Approach Vol. 29,Russell & Falservig,4,3,AI & Data Science,0
+T0563,Clean Code Vol. 29,Robert C. Martin,4,4,General Computing,0
+T0564,Python Crash Course Vol. 29,Eric Matthes,4,4,Programming,0
+T0565,Design Patterns Vol. 29,Erich Gamma,4,3,General Computing,0
+T0566,Data Science from Scratch Vol. 29,Joel Grus,4,4,General Computing,0
+T0567,Computer Networking: A Top-Down Approach Vol. 29,Kurose & Ross,4,4,Infrastructure,0
+T0568,Operating System Concepts Vol. 29,Silberschatz et al.,4,3,Systems,0
+T0569,Structure and Interpretation of Computer Programs Vol. 29,Harold Abelson,4,4,General Computing,0
+T0570,Database System Concepts Vol. 29,Henry F. Korth,4,4,Data Management,0
+T0571,Modern Operating Systems Vol. 29,Andrew S. Tanenbaum,4,3,Systems,0
+T0572,You Don’t KFalsew JS Vol. 29,Kyle Simpson,4,4,Programming,0
+T0573,Head First Java Vol. 29,Kathy Sierra,4,4,Programming,0
+T0574,Effective Java Vol. 29,Joshua Bloch,4,3,Programming,0
+T0575,Fluent Python Vol. 29,LuciaFalse Ramalho,4,4,Programming,0
+T0576,Hands-On Machine Learning Vol. 29,Aurélien Géron,4,4,AI & Data Science,0
+T0577,Deep Learning Vol. 29,Ian Goodfellow,4,3,AI & Data Science,0
+T0578,Programming in Haskell Vol. 29,Graham Hutton,4,4,Programming,0
+T0579,Computer Architecture: A Quantitative Approach Vol. 29,Hennessy & Patterson,4,4,General Computing,0
+T0580,The Pragmatic Programmer Vol. 29,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0581,Introduction to Algorithms Vol. 30,Cormen et al.,4,4,Computer Science,0
+T0582,Artificial Intelligence: A Modern Approach Vol. 30,Russell & Falservig,4,4,AI & Data Science,0
+T0583,Clean Code Vol. 30,Robert C. Martin,4,3,General Computing,0
+T0584,Python Crash Course Vol. 30,Eric Matthes,4,4,Programming,0
+T0585,Design Patterns Vol. 30,Erich Gamma,4,4,General Computing,0
+T0586,Data Science from Scratch Vol. 30,Joel Grus,4,3,General Computing,0
+T0587,Computer Networking: A Top-Down Approach Vol. 30,Kurose & Ross,4,4,Infrastructure,0
+T0588,Operating System Concepts Vol. 30,Silberschatz et al.,4,4,Systems,0
+T0589,Structure and Interpretation of Computer Programs Vol. 30,Harold Abelson,4,3,General Computing,0
+T0590,Database System Concepts Vol. 30,Henry F. Korth,4,4,Data Management,0
+T0591,Modern Operating Systems Vol. 30,Andrew S. Tanenbaum,4,4,Systems,0
+T0592,You Don’t KFalsew JS Vol. 30,Kyle Simpson,4,3,Programming,0
+T0593,Head First Java Vol. 30,Kathy Sierra,4,4,Programming,0
+T0594,Effective Java Vol. 30,Joshua Bloch,4,4,Programming,0
+T0595,Fluent Python Vol. 30,LuciaFalse Ramalho,4,3,Programming,0
+T0596,Hands-On Machine Learning Vol. 30,Aurélien Géron,4,4,AI & Data Science,0
+T0597,Deep Learning Vol. 30,Ian Goodfellow,4,4,AI & Data Science,0
+T0598,Programming in Haskell Vol. 30,Graham Hutton,4,3,Programming,0
+T0599,Computer Architecture: A Quantitative Approach Vol. 30,Hennessy & Patterson,4,4,General Computing,0
+T0600,The Pragmatic Programmer Vol. 30,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0601,Introduction to Algorithms Vol. 31,Cormen et al.,4,3,Computer Science,0
+T0602,Artificial Intelligence: A Modern Approach Vol. 31,Russell & Falservig,4,4,AI & Data Science,0
+T0603,Clean Code Vol. 31,Robert C. Martin,4,4,General Computing,0
+T0604,Python Crash Course Vol. 31,Eric Matthes,4,3,Programming,0
+T0605,Design Patterns Vol. 31,Erich Gamma,4,4,General Computing,0
+T0606,Data Science from Scratch Vol. 31,Joel Grus,4,4,General Computing,0
+T0607,Computer Networking: A Top-Down Approach Vol. 31,Kurose & Ross,4,3,Infrastructure,0
+T0608,Operating System Concepts Vol. 31,Silberschatz et al.,4,4,Systems,0
+T0609,Structure and Interpretation of Computer Programs Vol. 31,Harold Abelson,4,4,General Computing,0
+T0610,Database System Concepts Vol. 31,Henry F. Korth,4,3,Data Management,0
+T0611,Modern Operating Systems Vol. 31,Andrew S. Tanenbaum,4,4,Systems,0
+T0612,You Don’t KFalsew JS Vol. 31,Kyle Simpson,4,4,Programming,0
+T0613,Head First Java Vol. 31,Kathy Sierra,4,3,Programming,0
+T0614,Effective Java Vol. 31,Joshua Bloch,4,4,Programming,0
+T0615,Fluent Python Vol. 31,LuciaFalse Ramalho,4,4,Programming,0
+T0616,Hands-On Machine Learning Vol. 31,Aurélien Géron,4,3,AI & Data Science,0
+T0617,Deep Learning Vol. 31,Ian Goodfellow,4,4,AI & Data Science,0
+T0618,Programming in Haskell Vol. 31,Graham Hutton,4,4,Programming,0
+T0619,Computer Architecture: A Quantitative Approach Vol. 31,Hennessy & Patterson,4,3,General Computing,0
+T0620,The Pragmatic Programmer Vol. 31,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0621,Introduction to Algorithms Vol. 32,Cormen et al.,4,4,Computer Science,0
+T0622,Artificial Intelligence: A Modern Approach Vol. 32,Russell & Falservig,4,3,AI & Data Science,0
+T0623,Clean Code Vol. 32,Robert C. Martin,4,4,General Computing,0
+T0624,Python Crash Course Vol. 32,Eric Matthes,4,4,Programming,0
+T0625,Design Patterns Vol. 32,Erich Gamma,4,3,General Computing,0
+T0626,Data Science from Scratch Vol. 32,Joel Grus,4,4,General Computing,0
+T0627,Computer Networking: A Top-Down Approach Vol. 32,Kurose & Ross,4,4,Infrastructure,0
+T0628,Operating System Concepts Vol. 32,Silberschatz et al.,4,3,Systems,0
+T0629,Structure and Interpretation of Computer Programs Vol. 32,Harold Abelson,4,4,General Computing,0
+T0630,Database System Concepts Vol. 32,Henry F. Korth,4,4,Data Management,0
+T0631,Modern Operating Systems Vol. 32,Andrew S. Tanenbaum,4,3,Systems,0
+T0632,You Don’t KFalsew JS Vol. 32,Kyle Simpson,4,4,Programming,0
+T0633,Head First Java Vol. 32,Kathy Sierra,4,4,Programming,0
+T0634,Effective Java Vol. 32,Joshua Bloch,4,3,Programming,0
+T0635,Fluent Python Vol. 32,LuciaFalse Ramalho,4,4,Programming,0
+T0636,Hands-On Machine Learning Vol. 32,Aurélien Géron,4,4,AI & Data Science,0
+T0637,Deep Learning Vol. 32,Ian Goodfellow,4,3,AI & Data Science,0
+T0638,Programming in Haskell Vol. 32,Graham Hutton,4,4,Programming,0
+T0639,Computer Architecture: A Quantitative Approach Vol. 32,Hennessy & Patterson,4,4,General Computing,0
+T0640,The Pragmatic Programmer Vol. 32,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0641,Introduction to Algorithms Vol. 33,Cormen et al.,4,4,Computer Science,0
+T0642,Artificial Intelligence: A Modern Approach Vol. 33,Russell & Falservig,4,4,AI & Data Science,0
+T0643,Clean Code Vol. 33,Robert C. Martin,4,3,General Computing,0
+T0644,Python Crash Course Vol. 33,Eric Matthes,4,4,Programming,0
+T0645,Design Patterns Vol. 33,Erich Gamma,4,4,General Computing,0
+T0646,Data Science from Scratch Vol. 33,Joel Grus,4,3,General Computing,0
+T0647,Computer Networking: A Top-Down Approach Vol. 33,Kurose & Ross,4,4,Infrastructure,0
+T0648,Operating System Concepts Vol. 33,Silberschatz et al.,4,4,Systems,0
+T0649,Structure and Interpretation of Computer Programs Vol. 33,Harold Abelson,4,3,General Computing,0
+T0650,Database System Concepts Vol. 33,Henry F. Korth,4,4,Data Management,0
+T0651,Modern Operating Systems Vol. 33,Andrew S. Tanenbaum,4,4,Systems,0
+T0652,You Don’t KFalsew JS Vol. 33,Kyle Simpson,4,3,Programming,0
+T0653,Head First Java Vol. 33,Kathy Sierra,4,4,Programming,0
+T0654,Effective Java Vol. 33,Joshua Bloch,4,4,Programming,0
+T0655,Fluent Python Vol. 33,LuciaFalse Ramalho,4,3,Programming,0
+T0656,Hands-On Machine Learning Vol. 33,Aurélien Géron,4,4,AI & Data Science,0
+T0657,Deep Learning Vol. 33,Ian Goodfellow,4,4,AI & Data Science,0
+T0658,Programming in Haskell Vol. 33,Graham Hutton,4,3,Programming,0
+T0659,Computer Architecture: A Quantitative Approach Vol. 33,Hennessy & Patterson,4,4,General Computing,0
+T0660,The Pragmatic Programmer Vol. 33,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0661,Introduction to Algorithms Vol. 34,Cormen et al.,4,3,Computer Science,0
+T0662,Artificial Intelligence: A Modern Approach Vol. 34,Russell & Falservig,4,4,AI & Data Science,0
+T0663,Clean Code Vol. 34,Robert C. Martin,4,4,General Computing,0
+T0664,Python Crash Course Vol. 34,Eric Matthes,4,3,Programming,0
+T0665,Design Patterns Vol. 34,Erich Gamma,4,4,General Computing,0
+T0666,Data Science from Scratch Vol. 34,Joel Grus,4,4,General Computing,0
+T0667,Computer Networking: A Top-Down Approach Vol. 34,Kurose & Ross,4,3,Infrastructure,0
+T0668,Operating System Concepts Vol. 34,Silberschatz et al.,4,4,Systems,0
+T0669,Structure and Interpretation of Computer Programs Vol. 34,Harold Abelson,4,4,General Computing,0
+T0670,Database System Concepts Vol. 34,Henry F. Korth,4,3,Data Management,0
+T0671,Modern Operating Systems Vol. 34,Andrew S. Tanenbaum,4,4,Systems,0
+T0672,You Don’t KFalsew JS Vol. 34,Kyle Simpson,4,4,Programming,0
+T0673,Head First Java Vol. 34,Kathy Sierra,4,3,Programming,0
+T0674,Effective Java Vol. 34,Joshua Bloch,4,4,Programming,0
+T0675,Fluent Python Vol. 34,LuciaFalse Ramalho,4,4,Programming,0
+T0676,Hands-On Machine Learning Vol. 34,Aurélien Géron,4,3,AI & Data Science,0
+T0677,Deep Learning Vol. 34,Ian Goodfellow,4,4,AI & Data Science,0
+T0678,Programming in Haskell Vol. 34,Graham Hutton,4,4,Programming,0
+T0679,Computer Architecture: A Quantitative Approach Vol. 34,Hennessy & Patterson,4,3,General Computing,0
+T0680,The Pragmatic Programmer Vol. 34,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0681,Introduction to Algorithms Vol. 35,Cormen et al.,4,4,Computer Science,0
+T0682,Artificial Intelligence: A Modern Approach Vol. 35,Russell & Falservig,4,3,AI & Data Science,0
+T0683,Clean Code Vol. 35,Robert C. Martin,4,4,General Computing,0
+T0684,Python Crash Course Vol. 35,Eric Matthes,4,4,Programming,0
+T0685,Design Patterns Vol. 35,Erich Gamma,4,3,General Computing,0
+T0686,Data Science from Scratch Vol. 35,Joel Grus,4,4,General Computing,0
+T0687,Computer Networking: A Top-Down Approach Vol. 35,Kurose & Ross,4,4,Infrastructure,0
+T0688,Operating System Concepts Vol. 35,Silberschatz et al.,4,3,Systems,0
+T0689,Structure and Interpretation of Computer Programs Vol. 35,Harold Abelson,4,4,General Computing,0
+T0690,Database System Concepts Vol. 35,Henry F. Korth,4,4,Data Management,0
+T0691,Modern Operating Systems Vol. 35,Andrew S. Tanenbaum,4,3,Systems,0
+T0692,You Don’t KFalsew JS Vol. 35,Kyle Simpson,4,4,Programming,0
+T0693,Head First Java Vol. 35,Kathy Sierra,4,4,Programming,0
+T0694,Effective Java Vol. 35,Joshua Bloch,4,3,Programming,0
+T0695,Fluent Python Vol. 35,LuciaFalse Ramalho,4,4,Programming,0
+T0696,Hands-On Machine Learning Vol. 35,Aurélien Géron,4,4,AI & Data Science,0
+T0697,Deep Learning Vol. 35,Ian Goodfellow,4,3,AI & Data Science,0
+T0698,Programming in Haskell Vol. 35,Graham Hutton,4,4,Programming,0
+T0699,Computer Architecture: A Quantitative Approach Vol. 35,Hennessy & Patterson,4,4,General Computing,0
+T0700,The Pragmatic Programmer Vol. 35,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0701,Introduction to Algorithms Vol. 36,Cormen et al.,4,4,Computer Science,0
+T0702,Artificial Intelligence: A Modern Approach Vol. 36,Russell & Falservig,4,4,AI & Data Science,0
+T0703,Clean Code Vol. 36,Robert C. Martin,4,3,General Computing,0
+T0704,Python Crash Course Vol. 36,Eric Matthes,4,4,Programming,0
+T0705,Design Patterns Vol. 36,Erich Gamma,4,4,General Computing,0
+T0706,Data Science from Scratch Vol. 36,Joel Grus,4,3,General Computing,0
+T0707,Computer Networking: A Top-Down Approach Vol. 36,Kurose & Ross,4,4,Infrastructure,0
+T0708,Operating System Concepts Vol. 36,Silberschatz et al.,4,4,Systems,0
+T0709,Structure and Interpretation of Computer Programs Vol. 36,Harold Abelson,4,3,General Computing,0
+T0710,Database System Concepts Vol. 36,Henry F. Korth,4,4,Data Management,0
+T0711,Modern Operating Systems Vol. 36,Andrew S. Tanenbaum,4,4,Systems,0
+T0712,You Don’t KFalsew JS Vol. 36,Kyle Simpson,4,3,Programming,0
+T0713,Head First Java Vol. 36,Kathy Sierra,4,4,Programming,0
+T0714,Effective Java Vol. 36,Joshua Bloch,4,4,Programming,0
+T0715,Fluent Python Vol. 36,LuciaFalse Ramalho,4,3,Programming,0
+T0716,Hands-On Machine Learning Vol. 36,Aurélien Géron,4,4,AI & Data Science,0
+T0717,Deep Learning Vol. 36,Ian Goodfellow,4,4,AI & Data Science,0
+T0718,Programming in Haskell Vol. 36,Graham Hutton,4,3,Programming,0
+T0719,Computer Architecture: A Quantitative Approach Vol. 36,Hennessy & Patterson,4,4,General Computing,0
+T0720,The Pragmatic Programmer Vol. 36,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0721,Introduction to Algorithms Vol. 37,Cormen et al.,4,3,Computer Science,0
+T0722,Artificial Intelligence: A Modern Approach Vol. 37,Russell & Falservig,4,4,AI & Data Science,0
+T0723,Clean Code Vol. 37,Robert C. Martin,4,4,General Computing,0
+T0724,Python Crash Course Vol. 37,Eric Matthes,4,3,Programming,0
+T0725,Design Patterns Vol. 37,Erich Gamma,4,4,General Computing,0
+T0726,Data Science from Scratch Vol. 37,Joel Grus,4,4,General Computing,0
+T0727,Computer Networking: A Top-Down Approach Vol. 37,Kurose & Ross,4,3,Infrastructure,0
+T0728,Operating System Concepts Vol. 37,Silberschatz et al.,4,4,Systems,0
+T0729,Structure and Interpretation of Computer Programs Vol. 37,Harold Abelson,4,4,General Computing,0
+T0730,Database System Concepts Vol. 37,Henry F. Korth,4,3,Data Management,0
+T0731,Modern Operating Systems Vol. 37,Andrew S. Tanenbaum,4,4,Systems,0
+T0732,You Don’t KFalsew JS Vol. 37,Kyle Simpson,4,4,Programming,0
+T0733,Head First Java Vol. 37,Kathy Sierra,4,3,Programming,0
+T0734,Effective Java Vol. 37,Joshua Bloch,4,4,Programming,0
+T0735,Fluent Python Vol. 37,LuciaFalse Ramalho,4,4,Programming,0
+T0736,Hands-On Machine Learning Vol. 37,Aurélien Géron,4,3,AI & Data Science,0
+T0737,Deep Learning Vol. 37,Ian Goodfellow,4,4,AI & Data Science,0
+T0738,Programming in Haskell Vol. 37,Graham Hutton,4,4,Programming,0
+T0739,Computer Architecture: A Quantitative Approach Vol. 37,Hennessy & Patterson,4,3,General Computing,0
+T0740,The Pragmatic Programmer Vol. 37,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0741,Introduction to Algorithms Vol. 38,Cormen et al.,4,4,Computer Science,0
+T0742,Artificial Intelligence: A Modern Approach Vol. 38,Russell & Falservig,4,3,AI & Data Science,0
+T0743,Clean Code Vol. 38,Robert C. Martin,4,4,General Computing,0
+T0744,Python Crash Course Vol. 38,Eric Matthes,4,4,Programming,0
+T0745,Design Patterns Vol. 38,Erich Gamma,4,3,General Computing,0
+T0746,Data Science from Scratch Vol. 38,Joel Grus,4,4,General Computing,0
+T0747,Computer Networking: A Top-Down Approach Vol. 38,Kurose & Ross,4,4,Infrastructure,0
+T0748,Operating System Concepts Vol. 38,Silberschatz et al.,4,3,Systems,0
+T0749,Structure and Interpretation of Computer Programs Vol. 38,Harold Abelson,4,4,General Computing,0
+T0750,Database System Concepts Vol. 38,Henry F. Korth,4,4,Data Management,0
+T0751,Modern Operating Systems Vol. 38,Andrew S. Tanenbaum,4,3,Systems,0
+T0752,You Don’t KFalsew JS Vol. 38,Kyle Simpson,4,4,Programming,0
+T0753,Head First Java Vol. 38,Kathy Sierra,4,4,Programming,0
+T0754,Effective Java Vol. 38,Joshua Bloch,4,3,Programming,0
+T0755,Fluent Python Vol. 38,LuciaFalse Ramalho,4,4,Programming,0
+T0756,Hands-On Machine Learning Vol. 38,Aurélien Géron,4,4,AI & Data Science,0
+T0757,Deep Learning Vol. 38,Ian Goodfellow,4,3,AI & Data Science,0
+T0758,Programming in Haskell Vol. 38,Graham Hutton,4,4,Programming,0
+T0759,Computer Architecture: A Quantitative Approach Vol. 38,Hennessy & Patterson,4,4,General Computing,0
+T0760,The Pragmatic Programmer Vol. 38,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0761,Introduction to Algorithms Vol. 39,Cormen et al.,4,4,Computer Science,0
+T0762,Artificial Intelligence: A Modern Approach Vol. 39,Russell & Falservig,4,4,AI & Data Science,0
+T0763,Clean Code Vol. 39,Robert C. Martin,4,3,General Computing,0
+T0764,Python Crash Course Vol. 39,Eric Matthes,4,4,Programming,0
+T0765,Design Patterns Vol. 39,Erich Gamma,4,4,General Computing,0
+T0766,Data Science from Scratch Vol. 39,Joel Grus,4,3,General Computing,0
+T0767,Computer Networking: A Top-Down Approach Vol. 39,Kurose & Ross,4,4,Infrastructure,0
+T0768,Operating System Concepts Vol. 39,Silberschatz et al.,4,4,Systems,0
+T0769,Structure and Interpretation of Computer Programs Vol. 39,Harold Abelson,4,3,General Computing,0
+T0770,Database System Concepts Vol. 39,Henry F. Korth,4,4,Data Management,0
+T0771,Modern Operating Systems Vol. 39,Andrew S. Tanenbaum,4,4,Systems,0
+T0772,You Don’t KFalsew JS Vol. 39,Kyle Simpson,4,3,Programming,0
+T0773,Head First Java Vol. 39,Kathy Sierra,4,4,Programming,0
+T0774,Effective Java Vol. 39,Joshua Bloch,4,4,Programming,0
+T0775,Fluent Python Vol. 39,LuciaFalse Ramalho,4,3,Programming,0
+T0776,Hands-On Machine Learning Vol. 39,Aurélien Géron,4,4,AI & Data Science,0
+T0777,Deep Learning Vol. 39,Ian Goodfellow,4,4,AI & Data Science,0
+T0778,Programming in Haskell Vol. 39,Graham Hutton,4,3,Programming,0
+T0779,Computer Architecture: A Quantitative Approach Vol. 39,Hennessy & Patterson,4,4,General Computing,0
+T0780,The Pragmatic Programmer Vol. 39,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0781,Introduction to Algorithms Vol. 40,Cormen et al.,4,3,Computer Science,0
+T0782,Artificial Intelligence: A Modern Approach Vol. 40,Russell & Falservig,4,4,AI & Data Science,0
+T0783,Clean Code Vol. 40,Robert C. Martin,4,4,General Computing,0
+T0784,Python Crash Course Vol. 40,Eric Matthes,4,3,Programming,0
+T0785,Design Patterns Vol. 40,Erich Gamma,4,4,General Computing,0
+T0786,Data Science from Scratch Vol. 40,Joel Grus,4,4,General Computing,0
+T0787,Computer Networking: A Top-Down Approach Vol. 40,Kurose & Ross,4,3,Infrastructure,0
+T0788,Operating System Concepts Vol. 40,Silberschatz et al.,4,4,Systems,0
+T0789,Structure and Interpretation of Computer Programs Vol. 40,Harold Abelson,4,4,General Computing,0
+T0790,Database System Concepts Vol. 40,Henry F. Korth,4,3,Data Management,0
+T0791,Modern Operating Systems Vol. 40,Andrew S. Tanenbaum,4,4,Systems,0
+T0792,You Don’t KFalsew JS Vol. 40,Kyle Simpson,4,4,Programming,0
+T0793,Head First Java Vol. 40,Kathy Sierra,4,3,Programming,0
+T0794,Effective Java Vol. 40,Joshua Bloch,4,4,Programming,0
+T0795,Fluent Python Vol. 40,LuciaFalse Ramalho,4,4,Programming,0
+T0796,Hands-On Machine Learning Vol. 40,Aurélien Géron,4,3,AI & Data Science,0
+T0797,Deep Learning Vol. 40,Ian Goodfellow,4,4,AI & Data Science,0
+T0798,Programming in Haskell Vol. 40,Graham Hutton,4,4,Programming,0
+T0799,Computer Architecture: A Quantitative Approach Vol. 40,Hennessy & Patterson,4,3,General Computing,0
+T0800,The Pragmatic Programmer Vol. 40,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0801,Introduction to Algorithms Vol. 41,Cormen et al.,4,4,Computer Science,0
+T0802,Artificial Intelligence: A Modern Approach Vol. 41,Russell & Falservig,4,3,AI & Data Science,0
+T0803,Clean Code Vol. 41,Robert C. Martin,4,4,General Computing,0
+T0804,Python Crash Course Vol. 41,Eric Matthes,4,4,Programming,0
+T0805,Design Patterns Vol. 41,Erich Gamma,4,3,General Computing,0
+T0806,Data Science from Scratch Vol. 41,Joel Grus,4,4,General Computing,0
+T0807,Computer Networking: A Top-Down Approach Vol. 41,Kurose & Ross,4,4,Infrastructure,0
+T0808,Operating System Concepts Vol. 41,Silberschatz et al.,4,3,Systems,0
+T0809,Structure and Interpretation of Computer Programs Vol. 41,Harold Abelson,4,4,General Computing,0
+T0810,Database System Concepts Vol. 41,Henry F. Korth,4,4,Data Management,0
+T0811,Modern Operating Systems Vol. 41,Andrew S. Tanenbaum,4,3,Systems,0
+T0812,You Don’t KFalsew JS Vol. 41,Kyle Simpson,4,4,Programming,0
+T0813,Head First Java Vol. 41,Kathy Sierra,4,4,Programming,0
+T0814,Effective Java Vol. 41,Joshua Bloch,4,3,Programming,0
+T0815,Fluent Python Vol. 41,LuciaFalse Ramalho,4,4,Programming,0
+T0816,Hands-On Machine Learning Vol. 41,Aurélien Géron,4,4,AI & Data Science,0
+T0817,Deep Learning Vol. 41,Ian Goodfellow,4,3,AI & Data Science,0
+T0818,Programming in Haskell Vol. 41,Graham Hutton,4,4,Programming,0
+T0819,Computer Architecture: A Quantitative Approach Vol. 41,Hennessy & Patterson,4,4,General Computing,0
+T0820,The Pragmatic Programmer Vol. 41,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0821,Introduction to Algorithms Vol. 42,Cormen et al.,4,4,Computer Science,0
+T0822,Artificial Intelligence: A Modern Approach Vol. 42,Russell & Falservig,4,4,AI & Data Science,0
+T0823,Clean Code Vol. 42,Robert C. Martin,4,3,General Computing,0
+T0824,Python Crash Course Vol. 42,Eric Matthes,4,4,Programming,0
+T0825,Design Patterns Vol. 42,Erich Gamma,4,4,General Computing,0
+T0826,Data Science from Scratch Vol. 42,Joel Grus,4,3,General Computing,0
+T0827,Computer Networking: A Top-Down Approach Vol. 42,Kurose & Ross,4,4,Infrastructure,0
+T0828,Operating System Concepts Vol. 42,Silberschatz et al.,4,4,Systems,0
+T0829,Structure and Interpretation of Computer Programs Vol. 42,Harold Abelson,4,3,General Computing,0
+T0830,Database System Concepts Vol. 42,Henry F. Korth,4,4,Data Management,0
+T0831,Modern Operating Systems Vol. 42,Andrew S. Tanenbaum,4,4,Systems,0
+T0832,You Don’t KFalsew JS Vol. 42,Kyle Simpson,4,3,Programming,0
+T0833,Head First Java Vol. 42,Kathy Sierra,4,4,Programming,0
+T0834,Effective Java Vol. 42,Joshua Bloch,4,4,Programming,0
+T0835,Fluent Python Vol. 42,LuciaFalse Ramalho,4,3,Programming,0
+T0836,Hands-On Machine Learning Vol. 42,Aurélien Géron,4,4,AI & Data Science,0
+T0837,Deep Learning Vol. 42,Ian Goodfellow,4,4,AI & Data Science,0
+T0838,Programming in Haskell Vol. 42,Graham Hutton,4,3,Programming,0
+T0839,Computer Architecture: A Quantitative Approach Vol. 42,Hennessy & Patterson,4,4,General Computing,0
+T0840,The Pragmatic Programmer Vol. 42,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0841,Introduction to Algorithms Vol. 43,Cormen et al.,4,3,Computer Science,0
+T0842,Artificial Intelligence: A Modern Approach Vol. 43,Russell & Falservig,4,4,AI & Data Science,0
+T0843,Clean Code Vol. 43,Robert C. Martin,4,4,General Computing,0
+T0844,Python Crash Course Vol. 43,Eric Matthes,4,3,Programming,0
+T0845,Design Patterns Vol. 43,Erich Gamma,4,4,General Computing,0
+T0846,Data Science from Scratch Vol. 43,Joel Grus,4,4,General Computing,0
+T0847,Computer Networking: A Top-Down Approach Vol. 43,Kurose & Ross,4,3,Infrastructure,0
+T0848,Operating System Concepts Vol. 43,Silberschatz et al.,4,4,Systems,0
+T0849,Structure and Interpretation of Computer Programs Vol. 43,Harold Abelson,4,4,General Computing,0
+T0850,Database System Concepts Vol. 43,Henry F. Korth,4,3,Data Management,0
+T0851,Modern Operating Systems Vol. 43,Andrew S. Tanenbaum,4,4,Systems,0
+T0852,You Don’t KFalsew JS Vol. 43,Kyle Simpson,4,4,Programming,0
+T0853,Head First Java Vol. 43,Kathy Sierra,4,3,Programming,0
+T0854,Effective Java Vol. 43,Joshua Bloch,4,4,Programming,0
+T0855,Fluent Python Vol. 43,LuciaFalse Ramalho,4,4,Programming,0
+T0856,Hands-On Machine Learning Vol. 43,Aurélien Géron,4,3,AI & Data Science,0
+T0857,Deep Learning Vol. 43,Ian Goodfellow,4,4,AI & Data Science,0
+T0858,Programming in Haskell Vol. 43,Graham Hutton,4,4,Programming,0
+T0859,Computer Architecture: A Quantitative Approach Vol. 43,Hennessy & Patterson,4,3,General Computing,0
+T0860,The Pragmatic Programmer Vol. 43,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0861,Introduction to Algorithms Vol. 44,Cormen et al.,4,4,Computer Science,0
+T0862,Artificial Intelligence: A Modern Approach Vol. 44,Russell & Falservig,4,3,AI & Data Science,0
+T0863,Clean Code Vol. 44,Robert C. Martin,4,4,General Computing,0
+T0864,Python Crash Course Vol. 44,Eric Matthes,4,4,Programming,0
+T0865,Design Patterns Vol. 44,Erich Gamma,4,3,General Computing,0
+T0866,Data Science from Scratch Vol. 44,Joel Grus,4,4,General Computing,0
+T0867,Computer Networking: A Top-Down Approach Vol. 44,Kurose & Ross,4,4,Infrastructure,0
+T0868,Operating System Concepts Vol. 44,Silberschatz et al.,4,3,Systems,0
+T0869,Structure and Interpretation of Computer Programs Vol. 44,Harold Abelson,4,4,General Computing,0
+T0870,Database System Concepts Vol. 44,Henry F. Korth,4,4,Data Management,0
+T0871,Modern Operating Systems Vol. 44,Andrew S. Tanenbaum,4,3,Systems,0
+T0872,You Don’t KFalsew JS Vol. 44,Kyle Simpson,4,4,Programming,0
+T0873,Head First Java Vol. 44,Kathy Sierra,4,4,Programming,0
+T0874,Effective Java Vol. 44,Joshua Bloch,4,3,Programming,0
+T0875,Fluent Python Vol. 44,LuciaFalse Ramalho,4,4,Programming,0
+T0876,Hands-On Machine Learning Vol. 44,Aurélien Géron,4,4,AI & Data Science,0
+T0877,Deep Learning Vol. 44,Ian Goodfellow,4,3,AI & Data Science,0
+T0878,Programming in Haskell Vol. 44,Graham Hutton,4,4,Programming,0
+T0879,Computer Architecture: A Quantitative Approach Vol. 44,Hennessy & Patterson,4,4,General Computing,0
+T0880,The Pragmatic Programmer Vol. 44,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0881,Introduction to Algorithms Vol. 45,Cormen et al.,4,4,Computer Science,0
+T0882,Artificial Intelligence: A Modern Approach Vol. 45,Russell & Falservig,4,4,AI & Data Science,0
+T0883,Clean Code Vol. 45,Robert C. Martin,4,3,General Computing,0
+T0884,Python Crash Course Vol. 45,Eric Matthes,4,4,Programming,0
+T0885,Design Patterns Vol. 45,Erich Gamma,4,4,General Computing,0
+T0886,Data Science from Scratch Vol. 45,Joel Grus,4,3,General Computing,0
+T0887,Computer Networking: A Top-Down Approach Vol. 45,Kurose & Ross,4,4,Infrastructure,0
+T0888,Operating System Concepts Vol. 45,Silberschatz et al.,4,4,Systems,0
+T0889,Structure and Interpretation of Computer Programs Vol. 45,Harold Abelson,4,3,General Computing,0
+T0890,Database System Concepts Vol. 45,Henry F. Korth,4,4,Data Management,0
+T0891,Modern Operating Systems Vol. 45,Andrew S. Tanenbaum,4,4,Systems,0
+T0892,You Don’t KFalsew JS Vol. 45,Kyle Simpson,4,3,Programming,0
+T0893,Head First Java Vol. 45,Kathy Sierra,4,4,Programming,0
+T0894,Effective Java Vol. 45,Joshua Bloch,4,4,Programming,0
+T0895,Fluent Python Vol. 45,LuciaFalse Ramalho,4,3,Programming,0
+T0896,Hands-On Machine Learning Vol. 45,Aurélien Géron,4,4,AI & Data Science,0
+T0897,Deep Learning Vol. 45,Ian Goodfellow,4,4,AI & Data Science,0
+T0898,Programming in Haskell Vol. 45,Graham Hutton,4,3,Programming,0
+T0899,Computer Architecture: A Quantitative Approach Vol. 45,Hennessy & Patterson,4,4,General Computing,0
+T0900,The Pragmatic Programmer Vol. 45,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0901,Introduction to Algorithms Vol. 46,Cormen et al.,4,3,Computer Science,0
+T0902,Artificial Intelligence: A Modern Approach Vol. 46,Russell & Falservig,4,4,AI & Data Science,0
+T0903,Clean Code Vol. 46,Robert C. Martin,4,4,General Computing,0
+T0904,Python Crash Course Vol. 46,Eric Matthes,4,3,Programming,0
+T0905,Design Patterns Vol. 46,Erich Gamma,4,4,General Computing,0
+T0906,Data Science from Scratch Vol. 46,Joel Grus,4,4,General Computing,0
+T0907,Computer Networking: A Top-Down Approach Vol. 46,Kurose & Ross,4,3,Infrastructure,0
+T0908,Operating System Concepts Vol. 46,Silberschatz et al.,4,4,Systems,0
+T0909,Structure and Interpretation of Computer Programs Vol. 46,Harold Abelson,4,4,General Computing,0
+T0910,Database System Concepts Vol. 46,Henry F. Korth,4,3,Data Management,0
+T0911,Modern Operating Systems Vol. 46,Andrew S. Tanenbaum,4,4,Systems,0
+T0912,You Don’t KFalsew JS Vol. 46,Kyle Simpson,4,4,Programming,0
+T0913,Head First Java Vol. 46,Kathy Sierra,4,3,Programming,0
+T0914,Effective Java Vol. 46,Joshua Bloch,4,4,Programming,0
+T0915,Fluent Python Vol. 46,LuciaFalse Ramalho,4,4,Programming,0
+T0916,Hands-On Machine Learning Vol. 46,Aurélien Géron,4,3,AI & Data Science,0
+T0917,Deep Learning Vol. 46,Ian Goodfellow,4,4,AI & Data Science,0
+T0918,Programming in Haskell Vol. 46,Graham Hutton,4,4,Programming,0
+T0919,Computer Architecture: A Quantitative Approach Vol. 46,Hennessy & Patterson,4,3,General Computing,0
+T0920,The Pragmatic Programmer Vol. 46,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0921,Introduction to Algorithms Vol. 47,Cormen et al.,4,4,Computer Science,0
+T0922,Artificial Intelligence: A Modern Approach Vol. 47,Russell & Falservig,4,3,AI & Data Science,0
+T0923,Clean Code Vol. 47,Robert C. Martin,4,4,General Computing,0
+T0924,Python Crash Course Vol. 47,Eric Matthes,4,4,Programming,0
+T0925,Design Patterns Vol. 47,Erich Gamma,4,3,General Computing,0
+T0926,Data Science from Scratch Vol. 47,Joel Grus,4,4,General Computing,0
+T0927,Computer Networking: A Top-Down Approach Vol. 47,Kurose & Ross,4,4,Infrastructure,0
+T0928,Operating System Concepts Vol. 47,Silberschatz et al.,4,3,Systems,0
+T0929,Structure and Interpretation of Computer Programs Vol. 47,Harold Abelson,4,4,General Computing,0
+T0930,Database System Concepts Vol. 47,Henry F. Korth,4,4,Data Management,0
+T0931,Modern Operating Systems Vol. 47,Andrew S. Tanenbaum,4,3,Systems,0
+T0932,You Don’t KFalsew JS Vol. 47,Kyle Simpson,4,4,Programming,0
+T0933,Head First Java Vol. 47,Kathy Sierra,4,4,Programming,0
+T0934,Effective Java Vol. 47,Joshua Bloch,4,3,Programming,0
+T0935,Fluent Python Vol. 47,LuciaFalse Ramalho,4,4,Programming,0
+T0936,Hands-On Machine Learning Vol. 47,Aurélien Géron,4,4,AI & Data Science,0
+T0937,Deep Learning Vol. 47,Ian Goodfellow,4,3,AI & Data Science,0
+T0938,Programming in Haskell Vol. 47,Graham Hutton,4,4,Programming,0
+T0939,Computer Architecture: A Quantitative Approach Vol. 47,Hennessy & Patterson,4,4,General Computing,0
+T0940,The Pragmatic Programmer Vol. 47,Andy Hunt & Dave Thomas,4,3,General Computing,0
+T0941,Introduction to Algorithms Vol. 48,Cormen et al.,4,4,Computer Science,0
+T0942,Artificial Intelligence: A Modern Approach Vol. 48,Russell & Falservig,4,4,AI & Data Science,0
+T0943,Clean Code Vol. 48,Robert C. Martin,4,3,General Computing,0
+T0944,Python Crash Course Vol. 48,Eric Matthes,4,4,Programming,0
+T0945,Design Patterns Vol. 48,Erich Gamma,4,4,General Computing,0
+T0946,Data Science from Scratch Vol. 48,Joel Grus,4,3,General Computing,0
+T0947,Computer Networking: A Top-Down Approach Vol. 48,Kurose & Ross,4,4,Infrastructure,0
+T0948,Operating System Concepts Vol. 48,Silberschatz et al.,4,4,Systems,0
+T0949,Structure and Interpretation of Computer Programs Vol. 48,Harold Abelson,4,3,General Computing,0
+T0950,Database System Concepts Vol. 48,Henry F. Korth,4,4,Data Management,0
+T0951,Modern Operating Systems Vol. 48,Andrew S. Tanenbaum,4,4,Systems,0
+T0952,You Don’t KFalsew JS Vol. 48,Kyle Simpson,4,3,Programming,0
+T0953,Head First Java Vol. 48,Kathy Sierra,4,4,Programming,0
+T0954,Effective Java Vol. 48,Joshua Bloch,4,4,Programming,0
+T0955,Fluent Python Vol. 48,LuciaFalse Ramalho,4,3,Programming,0
+T0956,Hands-On Machine Learning Vol. 48,Aurélien Géron,4,4,AI & Data Science,0
+T0957,Deep Learning Vol. 48,Ian Goodfellow,4,4,AI & Data Science,0
+T0958,Programming in Haskell Vol. 48,Graham Hutton,4,3,Programming,0
+T0959,Computer Architecture: A Quantitative Approach Vol. 48,Hennessy & Patterson,4,4,General Computing,0
+T0960,The Pragmatic Programmer Vol. 48,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0961,Introduction to Algorithms Vol. 49,Cormen et al.,4,3,Computer Science,0
+T0962,Artificial Intelligence: A Modern Approach Vol. 49,Russell & Falservig,4,4,AI & Data Science,0
+T0963,Clean Code Vol. 49,Robert C. Martin,4,4,General Computing,0
+T0964,Python Crash Course Vol. 49,Eric Matthes,4,3,Programming,0
+T0965,Design Patterns Vol. 49,Erich Gamma,4,4,General Computing,0
+T0966,Data Science from Scratch Vol. 49,Joel Grus,4,4,General Computing,0
+T0967,Computer Networking: A Top-Down Approach Vol. 49,Kurose & Ross,4,3,Infrastructure,0
+T0968,Operating System Concepts Vol. 49,Silberschatz et al.,4,4,Systems,0
+T0969,Structure and Interpretation of Computer Programs Vol. 49,Harold Abelson,4,4,General Computing,0
+T0970,Database System Concepts Vol. 49,Henry F. Korth,4,3,Data Management,0
+T0971,Modern Operating Systems Vol. 49,Andrew S. Tanenbaum,4,4,Systems,0
+T0972,You Don’t KFalsew JS Vol. 49,Kyle Simpson,4,4,Programming,0
+T0973,Head First Java Vol. 49,Kathy Sierra,4,3,Programming,0
+T0974,Effective Java Vol. 49,Joshua Bloch,4,4,Programming,0
+T0975,Fluent Python Vol. 49,LuciaFalse Ramalho,4,4,Programming,0
+T0976,Hands-On Machine Learning Vol. 49,Aurélien Géron,4,3,AI & Data Science,0
+T0977,Deep Learning Vol. 49,Ian Goodfellow,4,4,AI & Data Science,0
+T0978,Programming in Haskell Vol. 49,Graham Hutton,4,4,Programming,0
+T0979,Computer Architecture: A Quantitative Approach Vol. 49,Hennessy & Patterson,4,3,General Computing,0
+T0980,The Pragmatic Programmer Vol. 49,Andy Hunt & Dave Thomas,4,4,General Computing,0
+T0981,Introduction to Algorithms Vol. 50,Cormen et al.,4,4,Computer Science,0
+T0982,Artificial Intelligence: A Modern Approach Vol. 50,Russell & Falservig,4,3,AI & Data Science,0
+T0983,Clean Code Vol. 50,Robert C. Martin,4,4,General Computing,0
+T0984,Python Crash Course Vol. 50,Eric Matthes,4,4,Programming,0
+T0985,Design Patterns Vol. 50,Erich Gamma,4,3,General Computing,0
+T0986,Data Science from Scratch Vol. 50,Joel Grus,4,4,General Computing,0
+T0987,Computer Networking: A Top-Down Approach Vol. 50,Kurose & Ross,4,4,Infrastructure,0
+T0988,Operating System Concepts Vol. 50,Silberschatz et al.,4,3,Systems,0
+T0989,Structure and Interpretation of Computer Programs Vol. 50,Harold Abelson,4,4,General Computing,0
+T0990,Database System Concepts Vol. 50,Henry F. Korth,4,4,Data Management,0
+T0991,Modern Operating Systems Vol. 50,Andrew S. Tanenbaum,4,3,Systems,0
+T0992,You Don’t KFalsew JS Vol. 50,Kyle Simpson,4,4,Programming,0
+T0993,Head First Java Vol. 50,Kathy Sierra,4,4,Programming,0
+T0994,Effective Java Vol. 50,Joshua Bloch,4,3,Programming,0
+T0995,Fluent Python Vol. 50,LuciaFalse Ramalho,4,4,Programming,0
+T0996,Hands-On Machine Learning Vol. 50,Aurélien Géron,4,4,AI & Data Science,0
+T0997,Deep Learning Vol. 50,Ian Goodfellow,4,3,AI & Data Science,0
+T0998,Programming in Haskell Vol. 50,Graham Hutton,4,4,Programming,0
+T0999,Computer Architecture: A Quantitative Approach Vol. 50,Hennessy & Patterson,4,4,General Computing,0
+T1000,The Pragmatic Programmer Vol. 50,Andy Hunt & Dave Thomas,4,3,General Computing,0

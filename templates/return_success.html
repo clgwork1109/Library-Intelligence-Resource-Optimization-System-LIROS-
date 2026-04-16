@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Return Success - Library System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='styles.css') }}" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <a class="navbar-brand text-white" href="{{ url_for('index') }}">
+                <i class="fas fa-book-open"></i> Library System
+            </a>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card book-card">
+                    <div class="card-body text-center">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        
+                        <h1 class="text-success mb-4">✅ Book Returned Successfully!</h1>
+                        
+                        <div class="alert alert-success" role="alert">
+                            <h4 class="alert-heading">Thank You!</h4>
+                            <p class="mb-0">The book <strong>"{{ book.title }}"</strong> by <strong>{{ book.author }}</strong> 
+                                has been successfully returned and is now available for other students.</p>
+                        </div>
+
+                        <div class="card mt-4">
+                            <div class="card-header gradient-success text-white">
+                                <h5 class="mb-0">📖 Return Details</h5>
+                            </div>
+                            <div class="card-body">
+                                <p><strong>Book ID:</strong> {{ book.book_id }}</p>
+                                <p><strong>Title:</strong> {{ book.title }}</p>
+                                <p><strong>Author:</strong> {{ book.author }}</p>
+                                <p><strong>Status:</strong> <span class="badge bg-success">Available</span></p>
+                                <p><strong>Return Time:</strong> {{ return_time }}</p>
+                            </div>
+                        </div>
+
+                        {% if next_person and email_sent %}
+                            <div class="alert alert-info mt-4" role="alert">
+                                <h6><i class="fas fa-envelope"></i> Notification Sent!</h6>
+                                <p class="mb-0">
+                                    Great news! We've notified <strong>{{ next_person.email }}</strong> that this book is now available. 
+                                    The book has been automatically reserved for them for the next 2 hours.
+                                </p>
+                            </div>
+                        {% elif next_person and not email_sent %}
+                            <div class="alert alert-warning mt-4" role="alert">
+                                <h6><i class="fas fa-exclamation-triangle"></i> Email Issue</h6>
+                                <p class="mb-0">
+                                    The book has been returned successfully, but there was an issue sending the notification email 
+                                    to the next person in the waitlist. Please contact library staff.
+                                </p>
+                            </div>
+                        {% else %}
+                            <div class="alert alert-info mt-4" role="alert">
+                                <h6><i class="fas fa-info-circle"></i> Book Available</h6>
+                                <p class="mb-0">
+                                    This book is now available for immediate checkout. No one is currently on the waitlist.
+                                </p>
+                            </div>
+                        {% endif %}
+
+                        <div class="mt-4">
+                            <a href="{{ url_for('index') }}" class="btn btn-gradient btn-lg me-3">
+                                <i class="fas fa-home"></i> Back to Home
+                            </a>
+                            <a href="{{ url_for('return_book') }}" class="btn btn-outline-secondary btn-lg">
+                                <i class="fas fa-undo"></i> Return Another Book
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
